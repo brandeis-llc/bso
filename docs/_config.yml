@@ -1,0 +1,11 @@
+# Jekyll configuration for the BSO overview site (GitHub Pages, build from /docs).
+# The site root is this docs/ directory; the canonical JSON dump and the
+# build scripts live one level up and are intentionally not part of the site.
+
+title: Brandeis Semantic Ontology
+description: >-
+  A Generative-Lexicon ontology of English. Data release and overview.
+
+# No theme: the local _layouts/default.html controls all markup.
+# Sample data consumed by the page lives in _data/samples.json
+# (regenerate with scripts/build_samples.py).

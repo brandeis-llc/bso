@@ -1,0 +1,233 @@
+{
+    "entries": [
+        {
+            "gltype": "Entity",
+            "stem": "each",
+            "domain": "Science"
+        },
+        {
+            "gltype": "Male Person",
+            "stem": "he"
+        },
+        {
+            "gltype": "Human",
+            "stem": "he/she"
+        },
+        {
+            "gltype": "Female Person",
+            "stem": "her"
+        },
+        {
+            "gltype": "Female Person",
+            "stem": "herself",
+            "features": {
+                "#reflexive": true
+            }
+        },
+        {
+            "gltype": "Male Person",
+            "stem": "him"
+        },
+        {
+            "gltype": "Human",
+            "stem": "him/her"
+        },
+        {
+            "gltype": "Human",
+            "stem": "himself"
+        },
+        {
+            "gltype": "Human",
+            "stem": "himself/herself",
+            "features": {
+                "#reflexive": true
+            }
+        },
+        {
+            "gltype": "Male Person",
+            "stem": "his"
+        },
+        {
+            "gltype": "Human",
+            "stem": "his/her"
+        },
+        {
+            "gltype": "Human",
+            "stem": "i"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "it"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "its"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "itself",
+            "features": {
+                "#reflexive": true
+            }
+        },
+        {
+            "gltype": "Human",
+            "stem": "me"
+        },
+        {
+            "gltype": "Human",
+            "stem": "my"
+        },
+        {
+            "gltype": "Human",
+            "stem": "myself",
+            "features": {
+                "#reflexive": true
+            }
+        },
+        {
+            "gltype": "Human",
+            "stem": "one"
+        },
+        {
+            "gltype": "Human",
+            "stem": "our"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "ourself",
+            "features": {
+                "#reflexive": true
+            }
+        },
+        {
+            "gltype": "Human",
+            "stem": "ourselves",
+            "features": {
+                "#reflexive": true
+            }
+        },
+        {
+            "gltype": "Female Person",
+            "stem": "she"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "that"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "their"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "theirselves",
+            "features": {
+                "#reflexive": true
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "theirselves",
+            "features": {
+                "#reflexive": true
+            }
+        },
+        {
+            "gltype": "Entity",
+            "stem": "them"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "themself",
+            "features": {
+                "#reflexive": true
+            }
+        },
+        {
+            "gltype": "Entity",
+            "stem": "themselves",
+            "features": {
+                "#reflexive": true
+            }
+        },
+        {
+            "gltype": "Logical",
+            "stem": "there"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "these"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "they"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "this"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "those"
+        },
+        {
+            "gltype": "Human",
+            "stem": "us"
+        },
+        {
+            "gltype": "Human",
+            "stem": "we"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "what"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "which"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "who"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "whom"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "whos"
+        },
+        {
+            "gltype": "Entity",
+            "stem": "whose"
+        },
+        {
+            "gltype": "Human",
+            "stem": "you"
+        },
+        {
+            "gltype": "Human",
+            "stem": "your"
+        },
+        {
+            "gltype": "Human",
+            "stem": "yourself",
+            "features": {
+                "#reflexive": true
+            }
+        },
+        {
+            "gltype": "Human",
+            "stem": "yourselves"
+        },
+        {
+            "gltype": "Human",
+            "stem": "youself",
+            "features": {
+                "#reflexive": true
+            }
+        }
+    ]
+}

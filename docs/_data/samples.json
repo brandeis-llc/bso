@@ -1,0 +1,1304 @@
+{
+  "meta": {
+    "total_types": 4567,
+    "max_depth": 2,
+    "hierarchy_nodes": 135
+  },
+  "hierarchy": [
+    {
+      "name": "Entity",
+      "parent": "",
+      "branch": "entity",
+      "depth": 0,
+      "n_children": 8,
+      "residue": false
+    },
+    {
+      "name": "Group",
+      "parent": "Entity",
+      "branch": "entity",
+      "depth": 1,
+      "n_children": 8,
+      "residue": false
+    },
+    {
+      "name": "Animal Group",
+      "parent": "Group",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Group of Islands",
+      "parent": "Group",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 1,
+      "residue": false
+    },
+    {
+      "name": "Group of Leaves",
+      "parent": "Group",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Group of Stars",
+      "parent": "Group",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 1,
+      "residue": false
+    },
+    {
+      "name": "Human Group",
+      "parent": "Group",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 8,
+      "residue": false
+    },
+    {
+      "name": "Miscellanea",
+      "parent": "Group",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Plant Group",
+      "parent": "Group",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Travel Group",
+      "parent": "Group",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 1,
+      "residue": false
+    },
+    {
+      "name": "Immaterial Entity",
+      "parent": "Entity",
+      "branch": "entity",
+      "depth": 1,
+      "n_children": 5,
+      "residue": false
+    },
+    {
+      "name": "Abstract Agent of Causation",
+      "parent": "Immaterial Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 1,
+      "residue": false
+    },
+    {
+      "name": "Attribute",
+      "parent": "Immaterial Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 3,
+      "residue": false
+    },
+    {
+      "name": "Logical",
+      "parent": "Immaterial Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 9,
+      "residue": false
+    },
+    {
+      "name": "Proposition",
+      "parent": "Immaterial Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 7,
+      "residue": false
+    },
+    {
+      "name": "Psychological Entity",
+      "parent": "Immaterial Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 1,
+      "residue": false
+    },
+    {
+      "name": "Individuated Entity",
+      "parent": "Entity",
+      "branch": "entity",
+      "depth": 1,
+      "n_children": 14,
+      "residue": false
+    },
+    {
+      "name": "Area",
+      "parent": "Individuated Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 5,
+      "residue": false
+    },
+    {
+      "name": "Asset",
+      "parent": "Individuated Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 4,
+      "residue": false
+    },
+    {
+      "name": "Celestial Body",
+      "parent": "Individuated Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 3,
+      "residue": false
+    },
+    {
+      "name": "Individuated Functional Entity",
+      "parent": "Individuated Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 1,
+      "residue": false
+    },
+    {
+      "name": "Individuated Instrumental Entity",
+      "parent": "Individuated Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 2,
+      "residue": false
+    },
+    {
+      "name": "Measuring Tool",
+      "parent": "Individuated Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 2,
+      "residue": false
+    },
+    {
+      "name": "Representational Artifact",
+      "parent": "Individuated Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 12,
+      "residue": false
+    },
+    {
+      "name": "Social Entity",
+      "parent": "Individuated Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 3,
+      "residue": false
+    },
+    {
+      "name": "Sound",
+      "parent": "Individuated Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 2,
+      "residue": false
+    },
+    {
+      "name": "Source",
+      "parent": "Individuated Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 3,
+      "residue": false
+    },
+    {
+      "name": "System",
+      "parent": "Individuated Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 1,
+      "residue": false
+    },
+    {
+      "name": "Virtual Object",
+      "parent": "Individuated Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 5,
+      "residue": false
+    },
+    {
+      "name": "Visual Image",
+      "parent": "Individuated Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Visual Unrepresentational Artifact",
+      "parent": "Individuated Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Material Entity",
+      "parent": "Entity",
+      "branch": "entity",
+      "depth": 1,
+      "n_children": 10,
+      "residue": false
+    },
+    {
+      "name": "Drugs and Medicines",
+      "parent": "Material Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 32,
+      "residue": false
+    },
+    {
+      "name": "Inorganic Entity",
+      "parent": "Material Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 1,
+      "residue": false
+    },
+    {
+      "name": "Mass Entity",
+      "parent": "Material Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 1,
+      "residue": false
+    },
+    {
+      "name": "Material",
+      "parent": "Material Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 3,
+      "residue": false
+    },
+    {
+      "name": "Nourishment",
+      "parent": "Material Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 4,
+      "residue": false
+    },
+    {
+      "name": "Organic Entity",
+      "parent": "Material Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 5,
+      "residue": false
+    },
+    {
+      "name": "Particle",
+      "parent": "Material Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Physical Phenomenon",
+      "parent": "Material Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Substance",
+      "parent": "Material Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 12,
+      "residue": false
+    },
+    {
+      "name": "Waste Product",
+      "parent": "Material Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Part",
+      "parent": "Entity",
+      "branch": "entity",
+      "depth": 1,
+      "n_children": 6,
+      "residue": false
+    },
+    {
+      "name": "Metaphorical Part",
+      "parent": "Part",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Part of Individuated Entity",
+      "parent": "Part",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 4,
+      "residue": false
+    },
+    {
+      "name": "Part of Individuated Event",
+      "parent": "Part",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Part of Material Entity",
+      "parent": "Part",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 4,
+      "residue": false
+    },
+    {
+      "name": "Part of Organic Entity",
+      "parent": "Part",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 4,
+      "residue": false
+    },
+    {
+      "name": "Surface",
+      "parent": "Part",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 8,
+      "residue": false
+    },
+    {
+      "name": "Privative Entity",
+      "parent": "Entity",
+      "branch": "entity",
+      "depth": 1,
+      "n_children": 8,
+      "residue": false
+    },
+    {
+      "name": "Human Privative Professional Role",
+      "parent": "Privative Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Asset",
+      "parent": "Privative Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Diuretic",
+      "parent": "Privative Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Ethnic Role",
+      "parent": "Privative Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 2,
+      "residue": false
+    },
+    {
+      "name": "Privative Human",
+      "parent": "Privative Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Ingredient",
+      "parent": "Privative Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Kinship Role",
+      "parent": "Privative Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Religious Role",
+      "parent": "Privative Entity",
+      "branch": "entity",
+      "depth": 2,
+      "n_children": 2,
+      "residue": false
+    },
+    {
+      "name": "Reification",
+      "parent": "Entity",
+      "branch": "entity",
+      "depth": 1,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Shadow",
+      "parent": "Entity",
+      "branch": "entity",
+      "depth": 1,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Event",
+      "parent": "",
+      "branch": "event",
+      "depth": 0,
+      "n_children": 7,
+      "residue": false
+    },
+    {
+      "name": "Aux",
+      "parent": "Event",
+      "branch": "event",
+      "depth": 1,
+      "n_children": 0,
+      "residue": true
+    },
+    {
+      "name": "DisplayThis",
+      "parent": "Event",
+      "branch": "event",
+      "depth": 1,
+      "n_children": 0,
+      "residue": true
+    },
+    {
+      "name": "Dynamic Event",
+      "parent": "Event",
+      "branch": "event",
+      "depth": 1,
+      "n_children": 4,
+      "residue": false
+    },
+    {
+      "name": "Experience Activity",
+      "parent": "Dynamic Event",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Process",
+      "parent": "Dynamic Event",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 7,
+      "residue": false
+    },
+    {
+      "name": "Relational Process",
+      "parent": "Dynamic Event",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 9,
+      "residue": false
+    },
+    {
+      "name": "Transition",
+      "parent": "Dynamic Event",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 8,
+      "residue": false
+    },
+    {
+      "name": "Interesting Adverb Type",
+      "parent": "Event",
+      "branch": "event",
+      "depth": 1,
+      "n_children": 0,
+      "residue": true
+    },
+    {
+      "name": "Interjection",
+      "parent": "Event",
+      "branch": "event",
+      "depth": 1,
+      "n_children": 0,
+      "residue": true
+    },
+    {
+      "name": "Privative",
+      "parent": "Event",
+      "branch": "event",
+      "depth": 1,
+      "n_children": 44,
+      "residue": false
+    },
+    {
+      "name": "Impossibility State",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Improbability State",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Ability",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Act Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 2,
+      "residue": false
+    },
+    {
+      "name": "Privative Business Exchange Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Cause",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Cause Contain Relation",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Cognitive Ability",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Color Relation",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Completeness State",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Constitutive Relation",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Consume Nourishment Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Contain Relation",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Decide Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Desire Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Employment Relation",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Existence",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 1,
+      "residue": false
+    },
+    {
+      "name": "Privative Familiarity Marker",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Force Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Free State",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Hear Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Intimate Know Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Intoxicated Condition",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Know Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Locative Relation",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Marry Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Measure Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Move Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Name Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Operate Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Physical Perception Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Possession State",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Prepare Food Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Punish Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Related Consciousness State",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative See Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Sleep State",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Smell Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Succeed Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Taste Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Temporal Overlap Relation",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Trademark State",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Privative Vote Activity",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Uncertainty State",
+      "parent": "Privative",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "State",
+      "parent": "Event",
+      "branch": "event",
+      "depth": 1,
+      "n_children": 19,
+      "residue": false
+    },
+    {
+      "name": "Cognitive State",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 8,
+      "residue": false
+    },
+    {
+      "name": "Comparative State",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 11,
+      "residue": false
+    },
+    {
+      "name": "Constitutive Relation",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 15,
+      "residue": false
+    },
+    {
+      "name": "Copula",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 1,
+      "residue": false
+    },
+    {
+      "name": "Environment State",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 2,
+      "residue": false
+    },
+    {
+      "name": "Existence State",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 9,
+      "residue": false
+    },
+    {
+      "name": "Goal Directed State",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 1,
+      "residue": false
+    },
+    {
+      "name": "Modal State",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 6,
+      "residue": false
+    },
+    {
+      "name": "Negative State",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 8,
+      "residue": false
+    },
+    {
+      "name": "Norm Related State",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 2,
+      "residue": false
+    },
+    {
+      "name": "Origin Relation",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 3,
+      "residue": false
+    },
+    {
+      "name": "Physical Sensation State",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 1,
+      "residue": false
+    },
+    {
+      "name": "Physical State",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 4,
+      "residue": false
+    },
+    {
+      "name": "Positive State",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 1,
+      "residue": false
+    },
+    {
+      "name": "Possession State",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 5,
+      "residue": false
+    },
+    {
+      "name": "Quantificational State",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 0,
+      "residue": false
+    },
+    {
+      "name": "Telic Relation",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 2,
+      "residue": false
+    },
+    {
+      "name": "Temporal Relation",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 9,
+      "residue": false
+    },
+    {
+      "name": "Value Relation",
+      "parent": "State",
+      "branch": "event",
+      "depth": 2,
+      "n_children": 11,
+      "residue": false
+    }
+  ],
+  "examples": [
+    {
+      "lemma": "potato",
+      "gltype": "Potato",
+      "senses": [
+        "Potato"
+      ],
+      "path": [
+        "Potato",
+        "Vegetable",
+        "Produce",
+        "Food",
+        "Nourishment",
+        "Material Entity",
+        "Entity"
+      ],
+      "qualia": [
+        {
+          "family": "CONSTITUTIVE",
+          "role": "constitutive",
+          "value": "Constitutive Relation",
+          "on_type": "Food",
+          "inherited": true
+        },
+        {
+          "family": "AGENTIVE",
+          "role": "directAgentive",
+          "value": "Origin Relation",
+          "on_type": "Food",
+          "inherited": true
+        },
+        {
+          "family": "AGENTIVE",
+          "role": "indirectAgentive",
+          "value": "Prepare Food Activity",
+          "on_type": "Food",
+          "inherited": true
+        },
+        {
+          "family": "TELIC",
+          "role": "indirectTelic",
+          "value": "Eat Activity",
+          "on_type": "Food",
+          "inherited": true
+        },
+        {
+          "family": "TELIC",
+          "role": "indirectTelic",
+          "value": "Take Nourishment Activity",
+          "on_type": "Nourishment",
+          "inherited": true
+        }
+      ],
+      "formal": "GLEntity"
+    },
+    {
+      "lemma": "bread",
+      "gltype": "Bread",
+      "senses": [
+        "Bread"
+      ],
+      "path": [
+        "Bread",
+        "Baked Good",
+        "Artifactual Food",
+        "Food",
+        "Nourishment",
+        "Material Entity",
+        "Entity"
+      ],
+      "qualia": [
+        {
+          "family": "AGENTIVE",
+          "role": "indirectAgentive",
+          "value": "Bake Activity",
+          "on_type": "Baked Good",
+          "inherited": true
+        },
+        {
+          "family": "CONSTITUTIVE",
+          "role": "constitutive",
+          "value": "Constitutive Relation",
+          "on_type": "Food",
+          "inherited": true
+        },
+        {
+          "family": "AGENTIVE",
+          "role": "directAgentive",
+          "value": "Origin Relation",
+          "on_type": "Food",
+          "inherited": true
+        },
+        {
+          "family": "AGENTIVE",
+          "role": "indirectAgentive",
+          "value": "Prepare Food Activity",
+          "on_type": "Food",
+          "inherited": true
+        },
+        {
+          "family": "TELIC",
+          "role": "indirectTelic",
+          "value": "Eat Activity",
+          "on_type": "Food",
+          "inherited": true
+        },
+        {
+          "family": "TELIC",
+          "role": "indirectTelic",
+          "value": "Take Nourishment Activity",
+          "on_type": "Nourishment",
+          "inherited": true
+        }
+      ],
+      "formal": "GLEntity"
+    },
+    {
+      "lemma": "spoon",
+      "gltype": "Spoon",
+      "senses": [
+        "Spoon"
+      ],
+      "path": [
+        "Spoon",
+        "Cutlery",
+        "Tableware",
+        "Household Artifact",
+        "Artifact Product Tool",
+        "Material Object with InstrumentTelic",
+        "Material Object",
+        "Inorganic Entity",
+        "Material Entity",
+        "Entity"
+      ],
+      "qualia": [
+        {
+          "family": "AGENTIVE",
+          "role": "indirectAgentive",
+          "value": "Event",
+          "on_type": "Household Artifact",
+          "inherited": true
+        },
+        {
+          "family": "AGENTIVE",
+          "role": "indirectAgentive",
+          "value": "Create Activity",
+          "on_type": "Artifact Product Tool",
+          "inherited": true
+        },
+        {
+          "family": "TELIC",
+          "role": "directTelic",
+          "value": "Assistance Activity",
+          "on_type": "Artifact Product Tool",
+          "inherited": true
+        },
+        {
+          "family": "TELIC",
+          "role": "instrumentTelic",
+          "value": "Event",
+          "on_type": "Material Object with InstrumentTelic",
+          "inherited": true
+        }
+      ],
+      "formal": "GLEntity"
+    }
+  ],
+  "event_examples": [
+    {
+      "lemma": "bake",
+      "gltype": "Bake Activity",
+      "senses": [
+        "Bake Activity",
+        "Undergo Cooking Activity"
+      ],
+      "path": [
+        "Bake Activity",
+        "Prepare Food Activity",
+        "Prepare Nourishment Activity",
+        "Prepare Activity",
+        "Create Activity",
+        "Cause Change of Existence",
+        "Cause Change of State",
+        "Transition",
+        "Dynamic Event",
+        "Event"
+      ],
+      "roles": [
+        {
+          "role": "instrument",
+          "filler": "Oven",
+          "on_type": "Bake Activity",
+          "inherited": false
+        },
+        {
+          "role": "theme",
+          "filler": "Food",
+          "on_type": "Prepare Food Activity",
+          "inherited": true
+        },
+        {
+          "role": "goal",
+          "filler": "Event",
+          "on_type": "Prepare Food Activity",
+          "inherited": true
+        },
+        {
+          "role": "externalArgument",
+          "filler": "Legal Entity",
+          "on_type": "Cause Change of Existence",
+          "inherited": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1425 @@
+{
+    "entries": [
+        {
+            "gltype": "TopType",
+            "stem": "''neath",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "''tween",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "''twixt",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "abaft",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "aboard",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "about",
+            "value": "#Approximate",
+            "features": {
+                "#value": "#Approximate",
+                "#partitive": false,
+                "#adverbType": "#NumberModifier"
+            },
+            "preposition_mappings": [
+                [
+                    "Representational Artifact",
+                    "#directTelic",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "above",
+            "value": "#GreaterThan",
+            "features": {
+                "#value": "#GreaterThan",
+                "#partitive": false,
+                "#adverbType": "#NumberModifier"
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "across",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "afore",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "after",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "against",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "agin",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "along",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "alongside",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "amid",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "amidst",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "among",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "amongst",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "anent",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "apart",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "around",
+            "value": "#Approximate",
+            "features": {
+                "#value": "#Approximate",
+                "#partitive": false,
+                "#adverbType": "#NumberModifier"
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "as",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "aslant",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "astride",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "at",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "athwart",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "atop",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "bar",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "barring",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "before",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "behind",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "below",
+            "value": "#LessThan",
+            "features": {
+                "#value": "#LessThan",
+                "#partitive": false,
+                "#adverbType": "#NumberModifier"
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "beneath",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "beside",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "besides",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "between",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "betwixt",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "beyond",
+            "value": "#GreaterThan",
+            "features": {
+                "#value": "#GreaterThan",
+                "#partitive": false,
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "but",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "by",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "Entity",
+                    "#location",
+                    "Area"
+                ],
+                [
+                    "Representational Artifact",
+                    "#indirectAgentive",
+                    "Legal Entity"
+                ],
+                [
+                    "Travel Activity",
+                    "#instrument",
+                    "Transportation Artifact"
+                ],
+                [
+                    "Event",
+                    "#location",
+                    "Area"
+                ],
+                [
+                    "Entity",
+                    "#indirectAgentive",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "circa",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "concerning",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "considering",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "despite",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "down",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "Entity",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "during",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "ere",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "except",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "excepting",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "following",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "for",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "Event",
+                    "#goal",
+                    "TopType"
+                ],
+                [
+                    "Representational Artifact",
+                    "#price",
+                    "Monetary Unit"
+                ],
+                [
+                    "Entity",
+                    "#indirectTelic",
+                    "Entity"
+                ],
+                [
+                    "Computer Entity",
+                    "#directTelic",
+                    "Computer Entity"
+                ],
+                [
+                    "Calendar",
+                    "#directTelic",
+                    "Year"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "from",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "Representational Artifact",
+                    "#indirectAgentive",
+                    "Institution"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ],
+                [
+                    "Entity",
+                    "#institution",
+                    "Institution"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "in",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "Entity",
+                    "#madeOf",
+                    "Material Entity"
+                ],
+                [
+                    "Human",
+                    "#isElementOf",
+                    "Group"
+                ],
+                [
+                    "Book",
+                    "#genre",
+                    "Book Format"
+                ],
+                [
+                    "Entity",
+                    "#location",
+                    "Area"
+                ],
+                [
+                    "Entity",
+                    "#location",
+                    "Material Entity"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "including",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "inside",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "into",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ],
+                [
+                    "Event",
+                    "#goal",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "like",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "mid",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "minus",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "near",
+            "value": "#Approximate",
+            "features": {
+                "#value": "#Approximate",
+                "#partitive": false,
+                "#adverbType": "#NumberModifier"
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "nearer",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "next",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "notwithstanding",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "o''er",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "of",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "Entity",
+                    "#hasElement",
+                    "TopType"
+                ],
+                [
+                    "Representational Artifact",
+                    "#directTelic",
+                    "TopType"
+                ],
+                [
+                    "Entity",
+                    "#institution",
+                    "Institution"
+                ],
+                [
+                    "Entity",
+                    "#directAgentive",
+                    "Entity"
+                ],
+                [
+                    "Entity",
+                    "#directTelic",
+                    "Entity"
+                ],
+                [
+                    "Event",
+                    "#theme",
+                    "TopType"
+                ],
+                [
+                    "Entity",
+                    "#includes",
+                    "Material Entity"
+                ],
+                [
+                    "Entity",
+                    "#location",
+                    "Area"
+                ],
+                [
+                    "Entity",
+                    "#hasMember",
+                    "Entity"
+                ],
+                [
+                    "Group",
+                    "#hasElement",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "off",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "on",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ],
+                [
+                    "Representational Artifact",
+                    "#directTelic",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "onto",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "opposite",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "out",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "outside",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "over",
+            "value": "#GreaterThan",
+            "features": {
+                "#value": "#GreaterThan",
+                "#partitive": false,
+                "#adverbType": "#NumberModifier"
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "past",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "pending",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "per",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "plus",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "qua",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "re",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "regarding",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "respecting",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "round",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "sans",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "save",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "saving",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "semi-",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "since",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "surrounding",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "than",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "thro''",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "through",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "throughout",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "thru",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "till",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "to",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ],
+                [
+                    "Directed Motion",
+                    "#locative",
+                    "Area"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "touching",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "toward",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "towards",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "under",
+            "value": "#LessThan",
+            "features": {
+                "#value": "#LessThan",
+                "#partitive": false,
+                "#adverbType": "#NumberModifier"
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "underneath",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ],
+                [
+                    "TopType",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "unlike",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "until",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "unto",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "up",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "upon",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "Entity",
+                    "#location",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "versus",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "via",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "TopType",
+                    "#locative",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "vis-a-vis",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "vis-`a-vis",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "vs",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "wanting",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "with",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "Representational Artifact",
+                    "#directTelic",
+                    "TopType"
+                ],
+                [
+                    "Entity",
+                    "#indirectTelic",
+                    "Entity"
+                ],
+                [
+                    "Event",
+                    "#coAgent",
+                    "Legal Entity"
+                ],
+                [
+                    "Book",
+                    "#indirectAgentive",
+                    "Writer"
+                ],
+                [
+                    "Food",
+                    "#directTelic",
+                    "Entity"
+                ],
+                [
+                    "Entity",
+                    "#hasPart",
+                    "Entity"
+                ],
+                [
+                    "CoAgentive Activity",
+                    "#coAgent",
+                    "TopType"
+                ],
+                [
+                    "Computer Entity",
+                    "#coAgent",
+                    "Computer Entity"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "within",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "Entity",
+                    "#hasPart",
+                    "Entity"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "without",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "worth",
+            "features": {
+                "#partitive": false
+            }
+        }
+    ]
+}

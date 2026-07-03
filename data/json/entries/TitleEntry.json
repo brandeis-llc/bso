@@ -1,0 +1,31 @@
+{
+    "entries": [
+        {
+            "gltype": "Allopathic Medical Doctor",
+            "stem": "dr"
+        },
+        {
+            "gltype": "Allopathic Medical Doctor",
+            "stem": "dr"
+        },
+        {
+            "gltype": "Movie",
+            "stem": "grease"
+        },
+        {
+            "gltype": "Female Person",
+            "stem": "ms",
+            "domain": "Medical"
+        },
+        {
+            "gltype": "Saint",
+            "stem": "st",
+            "domain": "Religion and Philosophy"
+        },
+        {
+            "gltype": "Saint",
+            "stem": "st",
+            "domain": "Religion and Philosophy"
+        }
+    ]
+}

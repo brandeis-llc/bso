@@ -1,0 +1,79 @@
+{
+    "entries": [
+        {
+            "gltype": "TopType",
+            "stem": "a few",
+            "tag": "#DT"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "a little",
+            "tag": "#DT"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "a lot of",
+            "tag": "#DT"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "a lot",
+            "tag": "#DT"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "how few",
+            "tag": "#WDT"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "how little",
+            "tag": "#WDT"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "how many",
+            "tag": "#WDT"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "how much",
+            "tag": "#WDT"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "lots of",
+            "tag": "#DT"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "the least",
+            "tag": "#DT"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "the most",
+            "tag": "#DT"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "too few",
+            "tag": "#DT"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "too little",
+            "tag": "#DT"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "too many",
+            "tag": "#DT"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "too much",
+            "tag": "#DT"
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+# Pin the local toolchain to the exact gem set GitHub Pages runs, so a local
+# `bundle exec jekyll serve` matches the deployed build rather than using
+# whatever Jekyll is installed system-wide.
+#
+# GitHub Pages ("Deploy from a branch", /docs source) ignores this file at
+# deploy time and builds with its own pinned `github-pages` gem; this Gemfile
+# exists for faithful local preview and to document the pinned versions.
+#
+# NOTE: `github-pages` pins Jekyll 3.10.x, which is happiest on Ruby 2.7-3.3.
+# On Ruby 3.4+ `bundle install` may fail (Jekyll 3.x relies on gems dropped
+# from the 3.4 stdlib). Use a Ruby version manager (rbenv/rvm/chruby) to get
+# a 3.1-3.3 interpreter for local preview, or skip local preview and let
+# GitHub Pages build it.
+source "https://rubygems.org"
+
+gem "github-pages", group: :jekyll_plugins
+gem "webrick", "~> 1.8"  # required for `jekyll serve` on Ruby 3+
+
+# Former default gems that Ruby 3.4 unbundled. They ship with the
+# interpreter but are no longer auto-available under Bundler, and the pinned
+# Jekyll 3.x stack still expects them. Declaring them here restores local
+# builds on Ruby 3.4+ (GitHub Pages runs an older Ruby and ignores this).
+gem "csv"
+gem "base64"
+gem "bigdecimal"
+gem "logger"
+gem "erb"

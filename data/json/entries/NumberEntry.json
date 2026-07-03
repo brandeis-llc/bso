@@ -1,0 +1,660 @@
+{
+    "entries": [
+        {
+            "gltype": "Number",
+            "stem": ".6",
+            "value": "0.6"
+        },
+        {
+            "gltype": "Number",
+            "stem": "billion",
+            "value": 1000000000
+        },
+        {
+            "gltype": "Number",
+            "stem": "billion-plus",
+            "value": 1000000001
+        },
+        {
+            "gltype": "Number",
+            "stem": "bln",
+            "value": 1000000000
+        },
+        {
+            "gltype": "Number",
+            "stem": "dozen",
+            "value": 12
+        },
+        {
+            "gltype": "Number",
+            "stem": "eight",
+            "value": 8
+        },
+        {
+            "gltype": "Number",
+            "stem": "eighteen",
+            "value": 18
+        },
+        {
+            "gltype": "Number",
+            "stem": "eighty",
+            "value": 80
+        },
+        {
+            "gltype": "Number",
+            "stem": "eighty-eight",
+            "value": 88
+        },
+        {
+            "gltype": "Number",
+            "stem": "eighty-five",
+            "value": 85
+        },
+        {
+            "gltype": "Number",
+            "stem": "eighty-four",
+            "value": 84
+        },
+        {
+            "gltype": "Number",
+            "stem": "eighty-nine",
+            "value": 89
+        },
+        {
+            "gltype": "Number",
+            "stem": "eighty-one",
+            "value": 81
+        },
+        {
+            "gltype": "Number",
+            "stem": "eighty-seven",
+            "value": 87
+        },
+        {
+            "gltype": "Number",
+            "stem": "eighty-six",
+            "value": 86
+        },
+        {
+            "gltype": "Number",
+            "stem": "eighty-three",
+            "value": 83
+        },
+        {
+            "gltype": "Number",
+            "stem": "eighty-two",
+            "value": 82
+        },
+        {
+            "gltype": "Number",
+            "stem": "eleven",
+            "value": 11
+        },
+        {
+            "gltype": "Number",
+            "stem": "fifteen",
+            "value": 15
+        },
+        {
+            "gltype": "Number",
+            "stem": "fifty",
+            "value": 50
+        },
+        {
+            "gltype": "Number",
+            "stem": "fifty-eight",
+            "value": 58
+        },
+        {
+            "gltype": "Number",
+            "stem": "fifty-five",
+            "value": 55
+        },
+        {
+            "gltype": "Number",
+            "stem": "fifty-four",
+            "value": 54
+        },
+        {
+            "gltype": "Number",
+            "stem": "fifty-nine",
+            "value": 59
+        },
+        {
+            "gltype": "Number",
+            "stem": "fifty-one",
+            "value": 51
+        },
+        {
+            "gltype": "Number",
+            "stem": "fifty-seven",
+            "value": 57
+        },
+        {
+            "gltype": "Number",
+            "stem": "fifty-six",
+            "value": 56
+        },
+        {
+            "gltype": "Number",
+            "stem": "fifty-three",
+            "value": 53
+        },
+        {
+            "gltype": "Number",
+            "stem": "fifty-two",
+            "value": 52
+        },
+        {
+            "gltype": "Number",
+            "stem": "five",
+            "value": 5
+        },
+        {
+            "gltype": "Number",
+            "stem": "five-hundred",
+            "value": 500
+        },
+        {
+            "gltype": "Number",
+            "stem": "forty",
+            "value": 40
+        },
+        {
+            "gltype": "Number",
+            "stem": "forty-eight",
+            "value": 48
+        },
+        {
+            "gltype": "Number",
+            "stem": "forty-five",
+            "value": 45
+        },
+        {
+            "gltype": "Number",
+            "stem": "forty-four",
+            "value": 44
+        },
+        {
+            "gltype": "Number",
+            "stem": "forty-nine",
+            "value": 49
+        },
+        {
+            "gltype": "Number",
+            "stem": "forty-one",
+            "value": 41
+        },
+        {
+            "gltype": "Number",
+            "stem": "forty-seven",
+            "value": 47
+        },
+        {
+            "gltype": "Number",
+            "stem": "forty-six",
+            "value": 46
+        },
+        {
+            "gltype": "Number",
+            "stem": "forty-three",
+            "value": 43
+        },
+        {
+            "gltype": "Number",
+            "stem": "forty-two",
+            "value": 42
+        },
+        {
+            "gltype": "Number",
+            "stem": "four",
+            "value": 4
+        },
+        {
+            "gltype": "Number",
+            "stem": "fourteen",
+            "value": 14
+        },
+        {
+            "gltype": "Number",
+            "stem": "half",
+            "value": "0.5"
+        },
+        {
+            "gltype": "Number",
+            "stem": "hundred",
+            "value": 100
+        },
+        {
+            "gltype": "Number",
+            "stem": "i",
+            "value": 1
+        },
+        {
+            "gltype": "Number",
+            "stem": "ii",
+            "value": 2
+        },
+        {
+            "gltype": "Number",
+            "stem": "iii",
+            "value": 3
+        },
+        {
+            "gltype": "Number",
+            "stem": "ix",
+            "value": 9
+        },
+        {
+            "gltype": "Number",
+            "stem": "million",
+            "value": 1000000
+        },
+        {
+            "gltype": "Number",
+            "stem": "mln",
+            "value": 1000000
+        },
+        {
+            "gltype": "Number",
+            "stem": "myth"
+        },
+        {
+            "gltype": "Number",
+            "stem": "nine",
+            "value": 9
+        },
+        {
+            "gltype": "Number",
+            "stem": "nine-thirty",
+            "value": 930
+        },
+        {
+            "gltype": "Number",
+            "stem": "niner",
+            "value": 9
+        },
+        {
+            "gltype": "Number",
+            "stem": "nineteen",
+            "value": 19
+        },
+        {
+            "gltype": "Number",
+            "stem": "ninety",
+            "value": 90
+        },
+        {
+            "gltype": "Number",
+            "stem": "ninety-eight",
+            "value": 98
+        },
+        {
+            "gltype": "Number",
+            "stem": "ninety-five",
+            "value": 95
+        },
+        {
+            "gltype": "Number",
+            "stem": "ninety-four",
+            "value": 94
+        },
+        {
+            "gltype": "Number",
+            "stem": "ninety-nine",
+            "value": 99
+        },
+        {
+            "gltype": "Number",
+            "stem": "ninety-one",
+            "value": 91
+        },
+        {
+            "gltype": "Number",
+            "stem": "ninety-seven",
+            "value": 97
+        },
+        {
+            "gltype": "Number",
+            "stem": "ninety-six",
+            "value": 96
+        },
+        {
+            "gltype": "Number",
+            "stem": "ninety-three",
+            "value": 93
+        },
+        {
+            "gltype": "Number",
+            "stem": "ninety-two",
+            "value": 92
+        },
+        {
+            "gltype": "Number",
+            "stem": "octillion",
+            "value": 1000000000000000000000000000
+        },
+        {
+            "gltype": "Number",
+            "stem": "oh"
+        },
+        {
+            "gltype": "Number",
+            "stem": "one",
+            "value": 1
+        },
+        {
+            "gltype": "Number",
+            "stem": "one-fifth",
+            "value": "0.2"
+        },
+        {
+            "gltype": "Number",
+            "stem": "one-half",
+            "value": "0.5"
+        },
+        {
+            "gltype": "Number",
+            "stem": "one-tenth",
+            "value": "0.1"
+        },
+        {
+            "gltype": "Number",
+            "stem": "one-third",
+            "value": "0.333"
+        },
+        {
+            "gltype": "Number",
+            "stem": "quadrillion",
+            "value": 1000000000000000
+        },
+        {
+            "gltype": "Number",
+            "stem": "quintillion",
+            "value": 1000000000000000000
+        },
+        {
+            "gltype": "Number",
+            "stem": "septillion",
+            "value": 1000000000000000000000000
+        },
+        {
+            "gltype": "Number",
+            "stem": "seven",
+            "value": 7
+        },
+        {
+            "gltype": "Number",
+            "stem": "seventeen",
+            "value": 17
+        },
+        {
+            "gltype": "Number",
+            "stem": "seventy",
+            "value": 70
+        },
+        {
+            "gltype": "Number",
+            "stem": "seventy-eight",
+            "value": 78
+        },
+        {
+            "gltype": "Number",
+            "stem": "seventy-five",
+            "value": 75
+        },
+        {
+            "gltype": "Number",
+            "stem": "seventy-four",
+            "value": 74
+        },
+        {
+            "gltype": "Number",
+            "stem": "seventy-nine",
+            "value": 79
+        },
+        {
+            "gltype": "Number",
+            "stem": "seventy-one",
+            "value": 71
+        },
+        {
+            "gltype": "Number",
+            "stem": "seventy-seven",
+            "value": 77
+        },
+        {
+            "gltype": "Number",
+            "stem": "seventy-six",
+            "value": 76
+        },
+        {
+            "gltype": "Number",
+            "stem": "seventy-three",
+            "value": 73
+        },
+        {
+            "gltype": "Number",
+            "stem": "seventy-two",
+            "value": 72
+        },
+        {
+            "gltype": "Number",
+            "stem": "sextillion",
+            "value": 1000000000000000000000
+        },
+        {
+            "gltype": "Number",
+            "stem": "six",
+            "value": 6
+        },
+        {
+            "gltype": "Number",
+            "stem": "six-four",
+            "value": 64
+        },
+        {
+            "gltype": "Number",
+            "stem": "sixteen",
+            "value": 16
+        },
+        {
+            "gltype": "Number",
+            "stem": "sixty",
+            "value": 60
+        },
+        {
+            "gltype": "Number",
+            "stem": "sixty-eight",
+            "value": 68
+        },
+        {
+            "gltype": "Number",
+            "stem": "sixty-five",
+            "value": 65
+        },
+        {
+            "gltype": "Number",
+            "stem": "sixty-nine",
+            "value": 69
+        },
+        {
+            "gltype": "Number",
+            "stem": "sixty-one",
+            "value": 61
+        },
+        {
+            "gltype": "Number",
+            "stem": "sixty-seven",
+            "value": 67
+        },
+        {
+            "gltype": "Number",
+            "stem": "sixty-six",
+            "value": 66
+        },
+        {
+            "gltype": "Number",
+            "stem": "sixty-three",
+            "value": 63
+        },
+        {
+            "gltype": "Number",
+            "stem": "sixty-two",
+            "value": 62
+        },
+        {
+            "gltype": "Number",
+            "stem": "ten",
+            "value": 10
+        },
+        {
+            "gltype": "Number",
+            "stem": "ten-fifty-five",
+            "value": 1055
+        },
+        {
+            "gltype": "Number",
+            "stem": "ten-twelve",
+            "value": 1012
+        },
+        {
+            "gltype": "Number",
+            "stem": "thirteen",
+            "value": 13
+        },
+        {
+            "gltype": "Number",
+            "stem": "thirty",
+            "value": 30
+        },
+        {
+            "gltype": "Number",
+            "stem": "thirty-eight",
+            "value": 38
+        },
+        {
+            "gltype": "Number",
+            "stem": "thirty-five",
+            "value": 35
+        },
+        {
+            "gltype": "Number",
+            "stem": "thirty-four",
+            "value": 34
+        },
+        {
+            "gltype": "Number",
+            "stem": "thirty-nine",
+            "value": 39
+        },
+        {
+            "gltype": "Number",
+            "stem": "thirty-one",
+            "value": 31
+        },
+        {
+            "gltype": "Number",
+            "stem": "thirty-seven",
+            "value": 37
+        },
+        {
+            "gltype": "Number",
+            "stem": "thirty-six",
+            "value": 36
+        },
+        {
+            "gltype": "Number",
+            "stem": "thirty-three",
+            "value": 33
+        },
+        {
+            "gltype": "Number",
+            "stem": "thirty-two",
+            "value": 32
+        },
+        {
+            "gltype": "Number",
+            "stem": "thousand",
+            "value": 1000
+        },
+        {
+            "gltype": "Number",
+            "stem": "three",
+            "value": 3
+        },
+        {
+            "gltype": "Number",
+            "stem": "trillion",
+            "value": 1000000000000
+        },
+        {
+            "gltype": "Number",
+            "stem": "twelve",
+            "value": 12
+        },
+        {
+            "gltype": "Number",
+            "stem": "twenty",
+            "value": 20
+        },
+        {
+            "gltype": "Number",
+            "stem": "twenty-eight",
+            "value": 28
+        },
+        {
+            "gltype": "Number",
+            "stem": "twenty-five",
+            "value": 25
+        },
+        {
+            "gltype": "Number",
+            "stem": "twenty-four",
+            "value": 24
+        },
+        {
+            "gltype": "Number",
+            "stem": "twenty-nine",
+            "value": 29
+        },
+        {
+            "gltype": "Number",
+            "stem": "twenty-one",
+            "value": 21
+        },
+        {
+            "gltype": "Number",
+            "stem": "twenty-seven",
+            "value": 27
+        },
+        {
+            "gltype": "Number",
+            "stem": "twenty-six",
+            "value": 26
+        },
+        {
+            "gltype": "Number",
+            "stem": "twenty-three",
+            "value": 23
+        },
+        {
+            "gltype": "Number",
+            "stem": "twenty-two",
+            "value": 22
+        },
+        {
+            "gltype": "Number",
+            "stem": "two",
+            "value": 2
+        },
+        {
+            "gltype": "Number",
+            "stem": "vanishing"
+        },
+        {
+            "gltype": "Number",
+            "stem": "zero"
+        }
+    ]
+}

@@ -1,0 +1,178 @@
+{
+    "entries": [
+        {
+            "gltype": "Number",
+            "stem": "billionth",
+            "value": 1000000000
+        },
+        {
+            "gltype": "Number",
+            "stem": "eighteenth",
+            "value": 18
+        },
+        {
+            "gltype": "Number",
+            "stem": "eighth",
+            "value": 8
+        },
+        {
+            "gltype": "Number",
+            "stem": "eightieth",
+            "value": 80
+        },
+        {
+            "gltype": "Number",
+            "stem": "eleventh",
+            "value": 11
+        },
+        {
+            "gltype": "Number",
+            "stem": "fifteenth",
+            "value": 15
+        },
+        {
+            "gltype": "Number",
+            "stem": "fifth",
+            "value": 5
+        },
+        {
+            "gltype": "Number",
+            "stem": "fiftieth",
+            "value": 50
+        },
+        {
+            "gltype": "Number",
+            "stem": "fifty-third",
+            "value": 53
+        },
+        {
+            "gltype": "Number",
+            "stem": "first",
+            "value": 1
+        },
+        {
+            "gltype": "Number",
+            "stem": "first-ever",
+            "value": 1
+        },
+        {
+            "gltype": "Number",
+            "stem": "fortieth",
+            "value": 40
+        },
+        {
+            "gltype": "Number",
+            "stem": "forty-fifth",
+            "value": 45
+        },
+        {
+            "gltype": "Number",
+            "stem": "fourteenth",
+            "value": 14
+        },
+        {
+            "gltype": "Number",
+            "stem": "fourth",
+            "value": 4
+        },
+        {
+            "gltype": "Number",
+            "stem": "hundredth",
+            "value": 100
+        },
+        {
+            "gltype": "Number",
+            "stem": "millionth",
+            "value": 1000000
+        },
+        {
+            "gltype": "Number",
+            "stem": "nineteenth",
+            "value": 19
+        },
+        {
+            "gltype": "Number",
+            "stem": "ninetieth",
+            "value": 90
+        },
+        {
+            "gltype": "Number",
+            "stem": "ninth",
+            "value": 9
+        },
+        {
+            "gltype": "Number",
+            "stem": "second",
+            "value": 2
+        },
+        {
+            "gltype": "Number",
+            "stem": "seventeenth",
+            "value": 17
+        },
+        {
+            "gltype": "Number",
+            "stem": "seventh",
+            "value": 7
+        },
+        {
+            "gltype": "Number",
+            "stem": "seventieth",
+            "value": 70
+        },
+        {
+            "gltype": "Number",
+            "stem": "sixteenth",
+            "value": 16
+        },
+        {
+            "gltype": "Number",
+            "stem": "sixth",
+            "value": 6
+        },
+        {
+            "gltype": "Number",
+            "stem": "sixtieth",
+            "value": 60
+        },
+        {
+            "gltype": "Number",
+            "stem": "tenth",
+            "value": 10
+        },
+        {
+            "gltype": "Number",
+            "stem": "third",
+            "value": 3
+        },
+        {
+            "gltype": "Number",
+            "stem": "thirteenth",
+            "value": 13
+        },
+        {
+            "gltype": "Number",
+            "stem": "thirtieth",
+            "value": 30
+        },
+        {
+            "gltype": "Number",
+            "stem": "thousandth",
+            "value": 1000
+        },
+        {
+            "gltype": "Number",
+            "stem": "twelfth",
+            "value": 12
+        },
+        {
+            "gltype": "Number",
+            "stem": "twentieth",
+            "value": 20
+        },
+        {
+            "gltype": "Number",
+            "stem": "zeroth"
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "entries": [
+        {
+            "gltype": "TopType",
+            "stem": "anything"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "behalf",
+            "domain": "Business"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "bet",
+            "features": {
+                "#possFirstName": "Human"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "hows"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "more",
+            "features": {
+                "#possLastName": "Human",
+                "#possFirstName": "Human",
+                "#name": "More"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "something"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "thing"
+        }
+    ]
+}

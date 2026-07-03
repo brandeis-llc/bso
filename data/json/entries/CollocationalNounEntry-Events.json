@@ -1,0 +1,7374 @@
+{
+    "entries": [
+        {
+            "gltype": "Prepare Food Activity",
+            "stem": "a la carte",
+            "head": 3
+        },
+        {
+            "gltype": "Large Amount",
+            "stem": "a lot of",
+            "head": 2
+        },
+        {
+            "gltype": "Turning Motion",
+            "stem": "about turn",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Accident Event",
+            "stem": "accidental injury",
+            "head": 2
+        },
+        {
+            "gltype": "Owing Activity",
+            "stem": "account receivable",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Overplus Amount",
+            "stem": "account surplus",
+            "head": 2
+        },
+        {
+            "gltype": "Financial Planning",
+            "stem": "accountable plan",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Accounting Activity",
+            "stem": "accounting cycle",
+            "head": 2
+        },
+        {
+            "gltype": "Accounting Activity",
+            "stem": "accounting method",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Owing Activity",
+            "stem": "accounts receivable",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Bookkeeping Activity",
+            "stem": "accrual basis",
+            "head": 2
+        },
+        {
+            "gltype": "Bookkeeping Activity",
+            "stem": "accrual method",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Accounting Activity",
+            "stem": "accrual method",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Monetary Transfer Activity",
+            "stem": "accrued interest",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "achromatic vision",
+            "head": 2
+        },
+        {
+            "gltype": "Appraise Activity",
+            "stem": "acid test",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "to"
+            }
+        },
+        {
+            "gltype": "Owing Activity",
+            "stem": "acquisition debt",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Privative Manage Activity",
+            "stem": "act of folly",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Causation Activity",
+            "stem": "act of grace",
+            "head": 3
+        },
+        {
+            "gltype": "Gastritis",
+            "stem": "acute gastritis",
+            "head": 2
+        },
+        {
+            "gltype": "Glossitis",
+            "stem": "acute glossitis",
+            "head": 2
+        },
+        {
+            "gltype": "Leukaemia",
+            "stem": "acute leukemia",
+            "head": 2
+        },
+        {
+            "gltype": "Leukaemia",
+            "stem": "acute lymphoblastic leukemia",
+            "head": 3
+        },
+        {
+            "gltype": "Leukaemia",
+            "stem": "acute lymphocytic leukemia",
+            "head": 3
+        },
+        {
+            "gltype": "Leukaemia",
+            "stem": "acute myelocytic leukemia",
+            "head": 3
+        },
+        {
+            "gltype": "Leukaemia",
+            "stem": "acute myeloid leukemia",
+            "head": 3
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "acute schizophrenic episode",
+            "head": 3
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "adjusted basis",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Bookkeeping Activity",
+            "stem": "adjusted cost base",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "administration expense",
+            "head": 2
+        },
+        {
+            "gltype": "Trial Activity",
+            "stem": "administrative hearing"
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "adult education",
+            "head": 2
+        },
+        {
+            "gltype": "Age",
+            "stem": "adult life",
+            "head": 2
+        },
+        {
+            "gltype": "Adventure Travel Activity",
+            "stem": "adventure trip",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#locative",
+                "#ppHead1": "in"
+            }
+        },
+        {
+            "gltype": "Battle Activity",
+            "stem": "affaire d''honneur",
+            "head": 2
+        },
+        {
+            "gltype": "Future Relation",
+            "stem": "after age",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Future Relation",
+            "stem": "after time",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Cause Change of State",
+            "stem": "age increase",
+            "head": 2,
+            "domain": "Business"
+        },
+        {
+            "gltype": "Depression",
+            "stem": "agitated depression",
+            "head": 2
+        },
+        {
+            "gltype": "Attack Activity",
+            "stem": "air attack",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "air current",
+            "head": 2
+        },
+        {
+            "gltype": "Attack Activity",
+            "stem": "air raid",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "air sickness",
+            "head": 2
+        },
+        {
+            "gltype": "Air Travel Activity",
+            "stem": "air travel",
+            "head": 2
+        },
+        {
+            "gltype": "Arrive Activity",
+            "stem": "aircraft landing"
+        },
+        {
+            "gltype": "Arrive Activity",
+            "stem": "airplane landing"
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "all fours",
+            "head": 2
+        },
+        {
+            "gltype": "Allergy",
+            "stem": "allergic reaction",
+            "head": 2
+        },
+        {
+            "gltype": "Rhinitis",
+            "stem": "allergic rhinitis",
+            "head": 2
+        },
+        {
+            "gltype": "Ski Activity",
+            "stem": "alpine ski",
+            "head": 2
+        },
+        {
+            "gltype": "Depression",
+            "stem": "anaclitic depression",
+            "head": 2
+        },
+        {
+            "gltype": "Age",
+            "stem": "anal phase",
+            "head": 2
+        },
+        {
+            "gltype": "Age",
+            "stem": "anal stage",
+            "head": 2
+        },
+        {
+            "gltype": "Manner of Motion",
+            "stem": "angry walk",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Farming Activity",
+            "stem": "animal husbandry",
+            "head": 2
+        },
+        {
+            "gltype": "Other Inflammation",
+            "stem": "ankylosing spondylitis",
+            "head": 2
+        },
+        {
+            "gltype": "Anorexia",
+            "stem": "anorexia nervosa",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "antitrade wind",
+            "head": 2
+        },
+        {
+            "gltype": "Future Relation",
+            "stem": "approaching hours",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Equality State",
+            "stem": "arm''s length",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Steal Activity",
+            "stem": "armed robbery",
+            "head": 2
+        },
+        {
+            "gltype": "Negative Influence Activity",
+            "stem": "arms control",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "art class",
+            "head": 2
+        },
+        {
+            "gltype": "Other Measurement",
+            "stem": "arterial blood gases",
+            "head": 3
+        },
+        {
+            "gltype": "Create Material Entity Activity",
+            "stem": "assembly line",
+            "head": 2
+        },
+        {
+            "gltype": "Murder Activity",
+            "stem": "assisted suicide",
+            "head": 2
+        },
+        {
+            "gltype": "Sport Activity",
+            "stem": "athletic game",
+            "head": 2
+        },
+        {
+            "gltype": "Allergy",
+            "stem": "atopic allergy",
+            "head": 2
+        },
+        {
+            "gltype": "Play Game Activity",
+            "stem": "attack and defend",
+            "head": 1
+        },
+        {
+            "gltype": "Psychological Disorder",
+            "stem": "attention deficit disorder",
+            "head": 3
+        },
+        {
+            "gltype": "Psychological Disorder",
+            "stem": "attention deficit",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Communication Process",
+            "stem": "attorney-client privilege",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Name Activity",
+            "stem": "attribution exercise",
+            "head": 2,
+            "domain": "Business"
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "auction bridge",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "auction pitch",
+            "head": 2
+        },
+        {
+            "gltype": "Engineering Activity",
+            "stem": "audio engineering"
+        },
+        {
+            "gltype": "Record Activity",
+            "stem": "audio mixing",
+            "features": {
+                "#nominalizationType": "Software"
+            }
+        },
+        {
+            "gltype": "Audit Activity",
+            "stem": "audited account",
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Sport Competition Activity",
+            "stem": "australian open",
+            "domain": "Sports",
+            "features": {
+                "#possEntityName": true
+            }
+        },
+        {
+            "gltype": "Privative Available",
+            "stem": "back order",
+            "head": 2
+        },
+        {
+            "gltype": "Enmity",
+            "stem": "bad blood",
+            "head": 2
+        },
+        {
+            "gltype": "Business Exchange Activity",
+            "stem": "balance of payment",
+            "domain": "Business",
+            "features": {
+                "#nominalizationType": "Business Transaction Document"
+            }
+        },
+        {
+            "gltype": "Business Exchange Activity",
+            "stem": "balance of trade",
+            "domain": "Business",
+            "features": {
+                "#nominalizationType": "Business Transaction Document"
+            }
+        },
+        {
+            "gltype": "Attempt Activity",
+            "stem": "balancing act",
+            "head": 2
+        },
+        {
+            "gltype": "Ballroom Dance Activity",
+            "stem": "ballroom dancing"
+        },
+        {
+            "gltype": "Repair Activity",
+            "stem": "band aid",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "bandy legs",
+            "head": 2
+        },
+        {
+            "gltype": "Bank Deposit Activity",
+            "stem": "bank deposit"
+        },
+        {
+            "gltype": "Lend Money Activity",
+            "stem": "bank loan",
+            "head": 2
+        },
+        {
+            "gltype": "Attack with Weapon",
+            "stem": "barrage fire",
+            "head": 2
+        },
+        {
+            "gltype": "Measure Market Activity",
+            "stem": "basic earnings per share",
+            "domain": "Business",
+            "features": {
+                "#possEntityName": true
+            }
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "basket rummy",
+            "head": 2
+        },
+        {
+            "gltype": "Create Material Entity Activity",
+            "stem": "batch production",
+            "head": 2
+        },
+        {
+            "gltype": "Hit Activity",
+            "stem": "battering ram",
+            "head": 2
+        },
+        {
+            "gltype": "Decorate Activity",
+            "stem": "bay wreath",
+            "head": 2
+        },
+        {
+            "gltype": "Sleep State",
+            "stem": "beauty sleep",
+            "head": 2
+        },
+        {
+            "gltype": "Confirm Activity",
+            "stem": "bed check",
+            "head": 2
+        },
+        {
+            "gltype": "Behave Activity",
+            "stem": "bedside manner",
+            "head": 2
+        },
+        {
+            "gltype": "Communication Process",
+            "stem": "bell ringing",
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "for"
+            }
+        },
+        {
+            "gltype": "Cultural Dance",
+            "stem": "belly dance",
+            "head": 2
+        },
+        {
+            "gltype": "Compute Activity",
+            "stem": "benefit-cost ratio",
+            "domain": "Catalog"
+        },
+        {
+            "gltype": "Professional Activity",
+            "stem": "best practice",
+            "head": 2
+        },
+        {
+            "gltype": "Kinship Relation",
+            "stem": "bilateral descent",
+            "head": 2
+        },
+        {
+            "gltype": "Obligation State",
+            "stem": "binding agreement",
+            "head": 2
+        },
+        {
+            "gltype": "Birdwatching Activity",
+            "stem": "bird watching"
+        },
+        {
+            "gltype": "Party Activity",
+            "stem": "birthday party",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Negative Feeling",
+            "stem": "bitter pill",
+            "head": 2
+        },
+        {
+            "gltype": "Living Entity Physical Damage",
+            "stem": "black eye",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "black maria",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "blackwater fever",
+            "head": 2
+        },
+        {
+            "gltype": "Haemophilia",
+            "stem": "bleeder''s disease",
+            "head": 2
+        },
+        {
+            "gltype": "Date Activity",
+            "stem": "blind date",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "block anaesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "block anesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Business Exchange Activity",
+            "stem": "blocked currency",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Friendly Relationship",
+            "stem": "blood brotherhood",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "blood disorder",
+            "head": 2
+        },
+        {
+            "gltype": "Battle Activity",
+            "stem": "blood feud",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#coAgent",
+                "#ppHead1": "with"
+            }
+        },
+        {
+            "gltype": "Kinship Relation",
+            "stem": "blood kinship",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "blood poisoning"
+        },
+        {
+            "gltype": "Retaliate Activity",
+            "stem": "blow for blow",
+            "head": 2
+        },
+        {
+            "gltype": "Play Game Activity",
+            "stem": "board game",
+            "head": 2
+        },
+        {
+            "gltype": "Animal Racing Activity",
+            "stem": "boat racing"
+        },
+        {
+            "gltype": "Exercise Workout Activity",
+            "stem": "body sculpture",
+            "head": 2
+        },
+        {
+            "gltype": "Appraise Activity",
+            "stem": "bond rating",
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Cause to Join Activity",
+            "stem": "book binding",
+            "features": {
+                "#nominalizationType": "Book Physical Part",
+                "#name": "bookbinding"
+            }
+        },
+        {
+            "gltype": "Owing Activity",
+            "stem": "book debt",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Drug Amount Value",
+            "stem": "booster dose",
+            "head": 2
+        },
+        {
+            "gltype": "Drug Amount Value",
+            "stem": "booster shot",
+            "head": 2
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "borderline schizophrenia",
+            "head": 2
+        },
+        {
+            "gltype": "Collect Trash Activity",
+            "stem": "bottle collection",
+            "head": 2
+        },
+        {
+            "gltype": "Goal",
+            "stem": "bottom line",
+            "domain": "Health"
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "bow leg",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "bow legs",
+            "head": 2
+        },
+        {
+            "gltype": "Excretion Activity",
+            "stem": "bowel movement"
+        },
+        {
+            "gltype": "Boxing Activity",
+            "stem": "boxing match",
+            "head": 2
+        },
+        {
+            "gltype": "Name Activity",
+            "stem": "brand name",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Bake Activity",
+            "stem": "bread making"
+        },
+        {
+            "gltype": "Destroy Activity",
+            "stem": "break down",
+            "head": 1,
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Amount Relation",
+            "stem": "break point",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "bridge whist",
+            "head": 2
+        },
+        {
+            "gltype": "Cause to Join Activity",
+            "stem": "bringing close together",
+            "head": 3
+        },
+        {
+            "gltype": "Track-and-Field Activity",
+            "stem": "broad jump",
+            "head": 2
+        },
+        {
+            "gltype": "Dissatisfaction State",
+            "stem": "broken heart",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Disease",
+            "stem": "bronchial asthma",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "brooder pneumonia",
+            "head": 2
+        },
+        {
+            "gltype": "Bathe Activity",
+            "stem": "bubble bath",
+            "head": 2
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "budget cut",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "budget cut",
+            "head": 2
+        },
+        {
+            "gltype": "No Importance Amount",
+            "stem": "bugger all",
+            "head": 2
+        },
+        {
+            "gltype": "Fundamental Relation",
+            "stem": "building block",
+            "head": 2
+        },
+        {
+            "gltype": "Modify Activity",
+            "stem": "business cycle",
+            "head": 2
+        },
+        {
+            "gltype": "Business Activity",
+            "stem": "business cycle",
+            "head": 2
+        },
+        {
+            "gltype": "Business Activity",
+            "stem": "business event",
+            "head": 2
+        },
+        {
+            "gltype": "Professional Activity",
+            "stem": "business life",
+            "head": 2
+        },
+        {
+            "gltype": "Business Activity",
+            "stem": "business move",
+            "head": 2
+        },
+        {
+            "gltype": "Business Activity",
+            "stem": "business risk",
+            "head": 2
+        },
+        {
+            "gltype": "Business Activity",
+            "stem": "business venture",
+            "head": 2
+        },
+        {
+            "gltype": "Political Appoint Activity",
+            "stem": "by election",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Political Appoint Activity",
+            "stem": "bye election",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Sport Activity",
+            "stem": "byron nelson classic"
+        },
+        {
+            "gltype": "Bake Activity",
+            "stem": "cake mixing"
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "calm air",
+            "head": 2
+        },
+        {
+            "gltype": "Animal Racing Activity",
+            "stem": "camel racing"
+        },
+        {
+            "gltype": "Leukaemia",
+            "stem": "cancer of the blood",
+            "head": 4
+        },
+        {
+            "gltype": "Bowling Activity",
+            "stem": "candlepin bowling"
+        },
+        {
+            "gltype": "Film Festival",
+            "stem": "cannes film festival",
+            "head": 3,
+            "features": {
+                "#possEntityName": true,
+                "#name": "Cannes Film Festival"
+            }
+        },
+        {
+            "gltype": "Buy Product Activity",
+            "stem": "capital expenditure",
+            "head": 2,
+            "domain": "Business"
+        },
+        {
+            "gltype": "Cause Improve Activity",
+            "stem": "capital improvement",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Play Game Activity",
+            "stem": "capture the flag",
+            "head": 1
+        },
+        {
+            "gltype": "Disease",
+            "stem": "car sickness",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "card game",
+            "head": 2
+        },
+        {
+            "gltype": "Heart Disease",
+            "stem": "cardiovascular disease",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "carpal tunnel",
+            "domain": "Catalog"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "carrying charge",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Professional Activity",
+            "stem": "case load",
+            "head": 2
+        },
+        {
+            "gltype": "Monetary Transfer Activity",
+            "stem": "cash flow",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Cause Transfer Activity",
+            "stem": "cash in",
+            "head": 1
+        },
+        {
+            "gltype": "Bookkeeping Activity",
+            "stem": "cash method",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Compute Activity",
+            "stem": "cash-balance theory",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "catatonic schizophrenia",
+            "head": 2
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "catatonic type schizophrenia",
+            "head": 3
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "catechetical instruction",
+            "head": 2
+        },
+        {
+            "gltype": "Classify Activity",
+            "stem": "categorization scheme",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "cattle plague",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "caudal anaesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "caudal anesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "caudal block",
+            "head": 2
+        },
+        {
+            "gltype": "Causation Activity",
+            "stem": "causal factor"
+        },
+        {
+            "gltype": "Destroy Activity",
+            "stem": "cave in",
+            "head": 2
+        },
+        {
+            "gltype": "Cause to Enroll Activity",
+            "stem": "central contractor registration",
+            "head": 3
+        },
+        {
+            "gltype": "Accomodation Activity",
+            "stem": "centrally located place to stay",
+            "head": 3
+        },
+        {
+            "gltype": "Disease",
+            "stem": "cerebral palsy",
+            "domain": "Medical"
+        },
+        {
+            "gltype": "Stroke Disease",
+            "stem": "cerebrovascular accident",
+            "head": 2
+        },
+        {
+            "gltype": "Judge Activity",
+            "stem": "certificate judgment",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Privative Cause",
+            "stem": "chance event",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Cause",
+            "stem": "chance medley",
+            "head": 2
+        },
+        {
+            "gltype": "Change of Mind",
+            "stem": "change of mind",
+            "head": 3
+        },
+        {
+            "gltype": "Sell Product Activity",
+            "stem": "channel distribution",
+            "head": 2
+        },
+        {
+            "gltype": "Chemical Warfare",
+            "stem": "chemical warfare",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#coAgent",
+                "#ppHead1": "against"
+            }
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "chemin de fer",
+            "head": 3
+        },
+        {
+            "gltype": "Babysit Activity",
+            "stem": "child care",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "for"
+            }
+        },
+        {
+            "gltype": "Babysit Activity",
+            "stem": "child support"
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "chinook wind",
+            "head": 2
+        },
+        {
+            "gltype": "Haemophilia",
+            "stem": "christmas disease",
+            "head": 2
+        },
+        {
+            "gltype": "Color Relation",
+            "stem": "chromatic color",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Color Relation",
+            "stem": "chromatic colour",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Gastritis",
+            "stem": "chronic gastritis",
+            "head": 2
+        },
+        {
+            "gltype": "Glossitis",
+            "stem": "chronic glossitis",
+            "head": 2
+        },
+        {
+            "gltype": "Leukaemia",
+            "stem": "chronic leukemia",
+            "head": 2
+        },
+        {
+            "gltype": "Leukaemia",
+            "stem": "chronic lymphocytic leukemia",
+            "head": 3
+        },
+        {
+            "gltype": "Leukaemia",
+            "stem": "chronic myelocytic leukemia",
+            "head": 3
+        },
+        {
+            "gltype": "Protest Activity",
+            "stem": "civil disobedience",
+            "head": 2
+        },
+        {
+            "gltype": "Marry Activity",
+            "stem": "civil marriage",
+            "head": 2
+        },
+        {
+            "gltype": "Professional Activity",
+            "stem": "civil service",
+            "head": 2
+        },
+        {
+            "gltype": "Violate Norm Activity",
+            "stem": "civil wrong",
+            "head": 2
+        },
+        {
+            "gltype": "Undertake Legal Action",
+            "stem": "class action",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Enmity",
+            "stem": "class feeling"
+        },
+        {
+            "gltype": "Battle Activity",
+            "stem": "class struggle",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "with"
+            }
+        },
+        {
+            "gltype": "Battle Activity",
+            "stem": "class war",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "with"
+            }
+        },
+        {
+            "gltype": "Battle Activity",
+            "stem": "class warfare",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "with"
+            }
+        },
+        {
+            "gltype": "Classify Activity",
+            "stem": "classification scheme",
+            "head": 2
+        },
+        {
+            "gltype": "Boat Activity",
+            "stem": "clear sailing"
+        },
+        {
+            "gltype": "Weather Event",
+            "stem": "clear-air turbulence",
+            "head": 2
+        },
+        {
+            "gltype": "Depression",
+            "stem": "clinical depression",
+            "head": 2
+        },
+        {
+            "gltype": "Threaten Activity",
+            "stem": "close call",
+            "head": 2
+        },
+        {
+            "gltype": "Heart Surgery",
+            "stem": "closed-heart surgery",
+            "head": 2
+        },
+        {
+            "gltype": "Succeed Activity",
+            "stem": "clubhouse lead",
+            "head": 2,
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Extract Resource",
+            "stem": "coal mining"
+        },
+        {
+            "gltype": "Collect Coin Activity",
+            "stem": "coin collecting"
+        },
+        {
+            "gltype": "Collect Coin Activity",
+            "stem": "coin collection",
+            "head": 2
+        },
+        {
+            "gltype": "Negotiate Activity",
+            "stem": "collective bargaining"
+        },
+        {
+            "gltype": "Financial Planning",
+            "stem": "collective investment scheme",
+            "head": 3,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Medical Cleaning Activity",
+            "stem": "colonic irrigation",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "color blindness",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "colour blindness",
+            "head": 2
+        },
+        {
+            "gltype": "Future Relation",
+            "stem": "coming age",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Future Relation",
+            "stem": "coming days",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Future Relation",
+            "stem": "coming hours",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Participate Activity",
+            "stem": "coming into court",
+            "head": 3
+        },
+        {
+            "gltype": "Come Into Existence",
+            "stem": "coming of age",
+            "head": 1,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Join Activity",
+            "stem": "coming together",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "common cold",
+            "head": 2
+        },
+        {
+            "gltype": "Cold and Flu",
+            "stem": "common cold",
+            "head": 2
+        },
+        {
+            "gltype": "Agree Activity",
+            "stem": "common ground",
+            "domain": "Language"
+        },
+        {
+            "gltype": "Know Activity",
+            "stem": "common sense"
+        },
+        {
+            "gltype": "Skin Pathology",
+            "stem": "common wart",
+            "head": 2
+        },
+        {
+            "gltype": "Marry Activity",
+            "stem": "common-law marriage",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Superiority State",
+            "stem": "competitive advantage",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#source",
+                "#ppHead1": "over"
+            }
+        },
+        {
+            "gltype": "Inequality State",
+            "stem": "competitive disadvantage",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Superiority State",
+            "stem": "competitive edge",
+            "features": {
+                "#possEntityName": true,
+                "#name": "Competitive Edge"
+            }
+        },
+        {
+            "gltype": "Superiority State",
+            "stem": "competitive edge",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#source",
+                "#ppHead1": "over"
+            }
+        },
+        {
+            "gltype": "Owing Activity",
+            "stem": "compound interest",
+            "head": 2
+        },
+        {
+            "gltype": "Psychological Disorder",
+            "stem": "compulsive disorder"
+        },
+        {
+            "gltype": "Software Programming Activity",
+            "stem": "computer programming"
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "conduction anaesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "conduction deafness",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "conductive hearing loss",
+            "head": 3
+        },
+        {
+            "gltype": "Skin Pathology",
+            "stem": "condyloma acuminatum",
+            "head": 2
+        },
+        {
+            "gltype": "Trial Activity",
+            "stem": "confirmation hearing"
+        },
+        {
+            "gltype": "Judge Activity",
+            "stem": "consent judgment",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Cause Transfer Activity",
+            "stem": "conservation easement",
+            "head": 2
+        },
+        {
+            "gltype": "Assistance Activity",
+            "stem": "consumer advocacy",
+            "head": 2
+        },
+        {
+            "gltype": "Sport Activity",
+            "stem": "contact sport",
+            "head": 2
+        },
+        {
+            "gltype": "Ownership Relation",
+            "stem": "contingent asset",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Owing Activity",
+            "stem": "contingent liability",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Lend Money Activity",
+            "stem": "contingent loan",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "contract bridge",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "contract price",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Ability",
+            "stem": "core capability",
+            "head": 2
+        },
+        {
+            "gltype": "Ability",
+            "stem": "core competency",
+            "head": 2
+        },
+        {
+            "gltype": "Keratoplasty",
+            "stem": "corneal graft",
+            "head": 2,
+            "features": {
+                "#name": "corneal gaft"
+            }
+        },
+        {
+            "gltype": "Transplant Procedure",
+            "stem": "corneal graft",
+            "head": 2
+        },
+        {
+            "gltype": "Transplant Procedure",
+            "stem": "corneal transplant",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "correspondence course",
+            "head": 2
+        },
+        {
+            "gltype": "Plastic Surgery",
+            "stem": "cosmetic surgery",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "cost advantage",
+            "head": 2
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "cost cutting"
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "cost cutting"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "cost pool",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "cost reduction",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "cost saving"
+        },
+        {
+            "gltype": "Saving Money Activity",
+            "stem": "cost savings",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "cost structure",
+            "head": 2
+        },
+        {
+            "gltype": "Assessment Activity",
+            "stem": "cost-benefit analysis",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Compute Activity",
+            "stem": "cost-benefit analysis",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "cost-of-living allowance",
+            "head": 2
+        },
+        {
+            "gltype": "Sleep Disorder",
+            "stem": "cot death",
+            "head": 2
+        },
+        {
+            "gltype": "Retaliate Activity",
+            "stem": "counter- stroke",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Political Change",
+            "stem": "coup d''etat",
+            "head": 2
+        },
+        {
+            "gltype": "See Activity",
+            "stem": "coup d''oeil",
+            "head": 2
+        },
+        {
+            "gltype": "Succeed Activity",
+            "stem": "coup de grace",
+            "head": 3
+        },
+        {
+            "gltype": "Craftsmanship",
+            "stem": "coup de theatre",
+            "head": 3
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "course of instruction",
+            "head": 3
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "course of lectures",
+            "head": 3
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "course of study",
+            "head": 3
+        },
+        {
+            "gltype": "Sport Activity",
+            "stem": "court game",
+            "head": 2
+        },
+        {
+            "gltype": "Tennis Activity",
+            "stem": "court tennis",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "cover charge",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "crash course",
+            "head": 2
+        },
+        {
+            "gltype": "Guarantee Activity",
+            "stem": "credit default swap",
+            "head": 3,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Produce Sound Activity",
+            "stem": "crepitation rale",
+            "head": 2
+        },
+        {
+            "gltype": "Sleep Disorder",
+            "stem": "crib death",
+            "head": 2
+        },
+        {
+            "gltype": "Accuse Activity",
+            "stem": "criminal charge",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Condemn Activity",
+            "stem": "criminal conviction",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Trial Activity",
+            "stem": "criminal inquiry",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Goal",
+            "stem": "criminal intent",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Assessment Activity",
+            "stem": "critical analysis",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Assessment Activity",
+            "stem": "critical appraisal",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Colitis",
+            "stem": "crohn''s disease",
+            "head": 2
+        },
+        {
+            "gltype": "Ski Activity",
+            "stem": "cross country skiing"
+        },
+        {
+            "gltype": "Ski Activity",
+            "stem": "cross country",
+            "head": 2
+        },
+        {
+            "gltype": "Ski Activity",
+            "stem": "cross-country skiing"
+        },
+        {
+            "gltype": "Decorate Activity",
+            "stem": "crown of thorns",
+            "head": 3
+        },
+        {
+            "gltype": "Natural Earth Process",
+            "stem": "crustal deformation",
+            "domain": "Science"
+        },
+        {
+            "gltype": "Eat Activity",
+            "stem": "culinary journey",
+            "head": 2
+        },
+        {
+            "gltype": "Sport Competition Activity",
+            "stem": "cup final",
+            "head": 2
+        },
+        {
+            "gltype": "Monetary Transfer Activity",
+            "stem": "currency swap",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Monetary Transfer Activity",
+            "stem": "currency transaction",
+            "head": 2,
+            "domain": "Business"
+        },
+        {
+            "gltype": "Audit Activity",
+            "stem": "current cost accounting",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Cause Begin Activity",
+            "stem": "curtain raiser",
+            "head": 2
+        },
+        {
+            "gltype": "Business Activity",
+            "stem": "customer communication",
+            "head": 2
+        },
+        {
+            "gltype": "Assistance Activity",
+            "stem": "customer loyalty",
+            "head": 2
+        },
+        {
+            "gltype": "Business Assistance Activity",
+            "stem": "customer service",
+            "head": 2
+        },
+        {
+            "gltype": "Cutting Edge",
+            "stem": "cutting edge",
+            "head": 2
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "cutting off",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "cutting off",
+            "head": 2
+        },
+        {
+            "gltype": "Excision Procedure",
+            "stem": "cutting out",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "cystic fibrosis",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "cystic mastitis",
+            "head": 2
+        },
+        {
+            "gltype": "Curettage",
+            "stem": "d and c",
+            "head": 3
+        },
+        {
+            "gltype": "Modify Activity",
+            "stem": "daily variation",
+            "head": 2
+        },
+        {
+            "gltype": "Farming Activity",
+            "stem": "dairy farming"
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "dance lesson",
+            "head": 2
+        },
+        {
+            "gltype": "Sexual Assault Activity",
+            "stem": "date rape",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "day blindness",
+            "head": 2
+        },
+        {
+            "gltype": "Stock Market Activity",
+            "stem": "day trading"
+        },
+        {
+            "gltype": "Appreciate Activity",
+            "stem": "de creme de la creme",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Causation Activity",
+            "stem": "decisive factor",
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "for"
+            }
+        },
+        {
+            "gltype": "Legal Activity",
+            "stem": "declaratory relief",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Respond Activity",
+            "stem": "defence mechanism",
+            "head": 2
+        },
+        {
+            "gltype": "Superiority State",
+            "stem": "defending champion",
+            "head": 2,
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Accounting Activity",
+            "stem": "deferral and matching approach",
+            "head": 4,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "deferred acquisition cost",
+            "head": 3,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "degenerative disease",
+            "head": 2
+        },
+        {
+            "gltype": "Allergy",
+            "stem": "delayed allergy",
+            "head": 2
+        },
+        {
+            "gltype": "Hepatitis",
+            "stem": "delta hepatitis"
+        },
+        {
+            "gltype": "Bank Deposit Activity",
+            "stem": "demand deposit"
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "dementia praecox",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "depreciation allowance",
+            "head": 2
+        },
+        {
+            "gltype": "Depression",
+            "stem": "depressive disorder",
+            "head": 2
+        },
+        {
+            "gltype": "Curiosity Attitude",
+            "stem": "desire to know",
+            "head": 3
+        },
+        {
+            "gltype": "Causation Activity",
+            "stem": "determining factor",
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Extract Resource",
+            "stem": "diamond mining"
+        },
+        {
+            "gltype": "Disagree Activity",
+            "stem": "difference of opinion",
+            "head": 3
+        },
+        {
+            "gltype": "Obtain from Underground",
+            "stem": "digging up",
+            "head": 2
+        },
+        {
+            "gltype": "Curettage",
+            "stem": "dilatation and curettage",
+            "head": 3
+        },
+        {
+            "gltype": "Curettage",
+            "stem": "dilation and curettage",
+            "head": 3
+        },
+        {
+            "gltype": "Negotiate Activity",
+            "stem": "diplomatic negotiations",
+            "head": 2
+        },
+        {
+            "gltype": "Protest Activity",
+            "stem": "direct action",
+            "head": 2
+        },
+        {
+            "gltype": "Invest Activity",
+            "stem": "direct investment",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Vote Activity",
+            "stem": "direct primary",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "to"
+            }
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "disability of walking"
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "discount rate",
+            "head": 2
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "disorganized schizophrenia",
+            "head": 2
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "disorganized type schizophrenia",
+            "head": 3
+        },
+        {
+            "gltype": "Psychological Disorder",
+            "stem": "dissociative disorder",
+            "domain": "Health"
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "distance learning",
+            "domain": "Medical"
+        },
+        {
+            "gltype": "Modify Activity",
+            "stem": "diurnal variation",
+            "head": 2
+        },
+        {
+            "gltype": "Sell Product Activity",
+            "stem": "dividend stripping",
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Celebrate Activity",
+            "stem": "divine service",
+            "head": 2
+        },
+        {
+            "gltype": "Negotiate Activity",
+            "stem": "dollar diplomacy",
+            "head": 2
+        },
+        {
+            "gltype": "Airplane Travel Activity",
+            "stem": "domestic flight",
+            "head": 2,
+            "roles": {
+                "#ppHead1": "of",
+                "#subjectRole": "#theme",
+                "#ppRole1": "#locative"
+            }
+        },
+        {
+            "gltype": "Violate Norm Activity",
+            "stem": "double cross",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Owing Activity",
+            "stem": "doubtful debt",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Ski Activity",
+            "stem": "down hill skiing"
+        },
+        {
+            "gltype": "Ski Activity",
+            "stem": "downhill skiing",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "draw poker",
+            "head": 2
+        },
+        {
+            "gltype": "Artist Performance Activity",
+            "stem": "dress rehersal",
+            "head": 2
+        },
+        {
+            "gltype": "Extract Resource",
+            "stem": "drill rig",
+            "head": 2
+        },
+        {
+            "gltype": "Extract Resource",
+            "stem": "drilling rig",
+            "head": 2
+        },
+        {
+            "gltype": "Murder Activity",
+            "stem": "drive-by shooting"
+        },
+        {
+            "gltype": "Tour Activity",
+            "stem": "driving tour",
+            "head": 2
+        },
+        {
+            "gltype": "Lend Money Activity",
+            "stem": "drop line",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Arrive Activity",
+            "stem": "dropping anchor",
+            "head": 2
+        },
+        {
+            "gltype": "Saturnalia Activity",
+            "stem": "drunken revelry",
+            "head": 2
+        },
+        {
+            "gltype": "Clothes Cleaning Activity",
+            "stem": "dry cleaning"
+        },
+        {
+            "gltype": "Other Inflammation",
+            "stem": "dry socket",
+            "head": 2
+        },
+        {
+            "gltype": "Travel Activity",
+            "stem": "duck tour",
+            "head": 2
+        },
+        {
+            "gltype": "Play Game Activity",
+            "stem": "ducks and drakes",
+            "head": 3
+        },
+        {
+            "gltype": "Assessment Activity",
+            "stem": "due diligence",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "dummy whist",
+            "head": 2
+        },
+        {
+            "gltype": "Bike Activity",
+            "stem": "dune cycling",
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Weather Event",
+            "stem": "dust storm",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "dwindling away",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "dwindling away",
+            "head": 2
+        },
+        {
+            "gltype": "Measure Market Activity",
+            "stem": "earnings per share",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Natural Earth Process",
+            "stem": "earth tremor",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "east wind",
+            "head": 2
+        },
+        {
+            "gltype": "Easy State",
+            "stem": "easy going"
+        },
+        {
+            "gltype": "Psychological Disorder",
+            "stem": "eating disorder",
+            "head": 2
+        },
+        {
+            "gltype": "Eat Activity",
+            "stem": "eating habit",
+            "head": 2
+        },
+        {
+            "gltype": "Eat Diet Activity",
+            "stem": "eating well",
+            "head": 1
+        },
+        {
+            "gltype": "Negative Environment State",
+            "stem": "economic crisis",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "educational activity",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Gathering Activity",
+            "stem": "educational event",
+            "head": 2
+        },
+        {
+            "gltype": "Negative Quality Activity of Human",
+            "stem": "ego trip",
+            "head": 2
+        },
+        {
+            "gltype": "Weather Event",
+            "stem": "electric storm",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Weather Event",
+            "stem": "electrical storm",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Communication Process",
+            "stem": "electronic communication",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Manage Data Activity",
+            "stem": "electronic data processing"
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "elementary education",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Possession State",
+            "stem": "embarrassed circumstances",
+            "head": 2
+        },
+        {
+            "gltype": "Overplus Amount",
+            "stem": "embarrassment of riches",
+            "head": 1
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "embedded value",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Government Acquire Activity",
+            "stem": "eminent domain",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Lease Activity",
+            "stem": "emphyteutic lease",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Assistance Activity",
+            "stem": "employee assistance program",
+            "head": 3
+        },
+        {
+            "gltype": "Participate Activity",
+            "stem": "employee involvement",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Trial Activity",
+            "stem": "employment tribunal",
+            "head": 2,
+            "domain": "Business"
+        },
+        {
+            "gltype": "Encephalitis",
+            "stem": "encephalitis lethargica",
+            "head": 2
+        },
+        {
+            "gltype": "Depression",
+            "stem": "endogenous depression",
+            "head": 2
+        },
+        {
+            "gltype": "Entertainment Activity",
+            "stem": "entertainment event",
+            "head": 2
+        },
+        {
+            "gltype": "Encephalitis",
+            "stem": "epidemic encephalitis",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "epidural anaesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "epidural anesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Horse Riding Activity",
+            "stem": "equestrian sport",
+            "head": 2
+        },
+        {
+            "gltype": "Weather Event",
+            "stem": "equinoctial storm",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Ownership Relation",
+            "stem": "equity content",
+            "head": 2,
+            "domain": "Business"
+        },
+        {
+            "gltype": "Existence State",
+            "stem": "eternal life",
+            "head": 2
+        },
+        {
+            "gltype": "Choose Activity",
+            "stem": "evaluation criterion",
+            "head": 2
+        },
+        {
+            "gltype": "See Activity",
+            "stem": "evil eye",
+            "head": 2
+        },
+        {
+            "gltype": "Economic Management Activity",
+            "stem": "exchange rate mechanism",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "exchange rate",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Depression",
+            "stem": "exogenous depression",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Increase Size Activity",
+            "stem": "expanding upon",
+            "head": 2
+        },
+        {
+            "gltype": "Increase Size Activity",
+            "stem": "expanding upon",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "expenditure overhead",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "extension course",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "extension service",
+            "head": 2
+        },
+        {
+            "gltype": "Pay Activity",
+            "stem": "extinguishment of debt",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "extracurricular activity",
+            "head": 2
+        },
+        {
+            "gltype": "Repair Activity",
+            "stem": "face lift",
+            "head": 2
+        },
+        {
+            "gltype": "Plastic Surgery",
+            "stem": "face lifting"
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "face value",
+            "head": 2
+        },
+        {
+            "gltype": "Decrease Intensity Activity",
+            "stem": "fading away",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "fading away",
+            "head": 2
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "fair market value",
+            "domain": "Catalog"
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "fair rental value",
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Weakening Activity",
+            "stem": "falling off",
+            "head": 2
+        },
+        {
+            "gltype": "Disagree Activity",
+            "stem": "falling out"
+        },
+        {
+            "gltype": "Separate Activity",
+            "stem": "falling out",
+            "head": 2
+        },
+        {
+            "gltype": "Deceive Activity",
+            "stem": "false coloring"
+        },
+        {
+            "gltype": "Capture Activity",
+            "stem": "false imprisonment"
+        },
+        {
+            "gltype": "Deceive Activity",
+            "stem": "false swearing"
+        },
+        {
+            "gltype": "Kinship Relation",
+            "stem": "family relationship",
+            "head": 2
+        },
+        {
+            "gltype": "Play Game Activity",
+            "stem": "fantasy board game",
+            "head": 3
+        },
+        {
+            "gltype": "Lung Inflammation",
+            "stem": "farmer''s lung",
+            "head": 2
+        },
+        {
+            "gltype": "Party Activity",
+            "stem": "fat tuesday",
+            "head": 2
+        },
+        {
+            "gltype": "Accident Event",
+            "stem": "fatal accident",
+            "head": 2
+        },
+        {
+            "gltype": "Study Activity",
+            "stem": "feasibility study",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Recreational Activity",
+            "stem": "field day",
+            "head": 2
+        },
+        {
+            "gltype": "Track-and-Field Activity",
+            "stem": "field event",
+            "head": 2
+        },
+        {
+            "gltype": "Hockey Activity",
+            "stem": "field hockey",
+            "head": 2
+        },
+        {
+            "gltype": "Track-and-Field Activity",
+            "stem": "field sport",
+            "head": 2
+        },
+        {
+            "gltype": "Professional Activity",
+            "stem": "field work",
+            "domain": "Science"
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "figural blindness",
+            "head": 2
+        },
+        {
+            "gltype": "Skate Activity",
+            "stem": "figure skating",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "finance charge",
+            "head": 2
+        },
+        {
+            "gltype": "Assistance Activity",
+            "stem": "financial aid",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#activity",
+                "#ppHead1": "for"
+            }
+        },
+        {
+            "gltype": "Financial Planning",
+            "stem": "financial planning"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "finder''s fee",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Cause Improve Health Activity",
+            "stem": "first aid",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Reach Country Activity",
+            "stem": "first aliyah"
+        },
+        {
+            "gltype": "Introduce Activity",
+            "stem": "first appearance",
+            "head": 2
+        },
+        {
+            "gltype": "Positive Quality Activity",
+            "stem": "first class",
+            "head": 2
+        },
+        {
+            "gltype": "Bookkeeping Activity",
+            "stem": "first in , first out",
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Name Activity",
+            "stem": "first name",
+            "domain": "Science"
+        },
+        {
+            "gltype": "Cause Begin Activity",
+            "stem": "first step",
+            "head": 2
+        },
+        {
+            "gltype": "Positive Quality Activity",
+            "stem": "first water",
+            "head": 2
+        },
+        {
+            "gltype": "Healthy",
+            "stem": "fitness program",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "five hundred",
+            "head": 2
+        },
+        {
+            "gltype": "Ownership Relation",
+            "stem": "fixed asset",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "fixed costs",
+            "domain": "Business"
+        },
+        {
+            "gltype": "State",
+            "stem": "flesh and blood",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Grow Plant Activity",
+            "stem": "flower gardening"
+        },
+        {
+            "gltype": "Fish Activity",
+            "stem": "fly fishing"
+        },
+        {
+            "gltype": "Wrestling Activity",
+            "stem": "flying mare",
+            "head": 2
+        },
+        {
+            "gltype": "Sell Product Activity",
+            "stem": "for sale"
+        },
+        {
+            "gltype": "Business Exchange Activity",
+            "stem": "foreign exchange",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "formal education",
+            "head": 2
+        },
+        {
+            "gltype": "Car Competition Activity",
+            "stem": "formula one",
+            "head": 1
+        },
+        {
+            "gltype": "Sport Competition Activity",
+            "stem": "foro italico",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Directed Motion",
+            "stem": "forward motion",
+            "head": 2
+        },
+        {
+            "gltype": "Football Activity",
+            "stem": "forward pass",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Cause Begin Activity",
+            "stem": "foundation stone",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "four-card monte",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "fowl cholera",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "fowl pest",
+            "head": 2
+        },
+        {
+            "gltype": "Underpay Activity",
+            "stem": "free admission",
+            "head": 2
+        },
+        {
+            "gltype": "Forgive Activity",
+            "stem": "free pardon",
+            "head": 2
+        },
+        {
+            "gltype": "Underpay Activity",
+            "stem": "free quarters",
+            "head": 2
+        },
+        {
+            "gltype": "Underpay Activity",
+            "stem": "free seats",
+            "head": 2
+        },
+        {
+            "gltype": "Basketball Activity",
+            "stem": "free throw",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Sport Competition Activity",
+            "stem": "french open"
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "fresh breeze",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "fresh gale",
+            "head": 2
+        },
+        {
+            "gltype": "Friendly Relationship",
+            "stem": "friendly relationship",
+            "head": 2
+        },
+        {
+            "gltype": "Capture Activity",
+            "stem": "friendly takeover",
+            "head": 2
+        },
+        {
+            "gltype": "No Importance Amount",
+            "stem": "fuck all",
+            "head": 2
+        },
+        {
+            "gltype": "Monetary Take Activity",
+            "stem": "fund raiser",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#goal",
+                "#ppHead1": "for"
+            }
+        },
+        {
+            "gltype": "Celebrate Activity",
+            "stem": "gala affair",
+            "head": 2
+        },
+        {
+            "gltype": "Battle Activity",
+            "stem": "gang fight",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#coAgent",
+                "#ppHead1": "against"
+            }
+        },
+        {
+            "gltype": "Collect Trash Activity",
+            "stem": "garbage collection",
+            "head": 2
+        },
+        {
+            "gltype": "Collect Trash Activity",
+            "stem": "garbage pickup",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Improve Health Activity",
+            "stem": "gene therapy",
+            "domain": "Medical"
+        },
+        {
+            "gltype": "Accounting Activity",
+            "stem": "general accepted accounting principle",
+            "head": 4,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "general anaesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "general anesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Vote Activity",
+            "stem": "general election",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Accounting Activity",
+            "stem": "general straight-line depreciation system",
+            "head": 4,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "genetic abnormality",
+            "head": 2
+        },
+        {
+            "gltype": "Age",
+            "stem": "genital phase",
+            "head": 2
+        },
+        {
+            "gltype": "Age",
+            "stem": "genital stage",
+            "head": 2
+        },
+        {
+            "gltype": "Skin Pathology",
+            "stem": "genital wart",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "gentle breeze",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "gentle wind",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "genu valgum",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "genu varum",
+            "head": 2
+        },
+        {
+            "gltype": "Adventure Travel Activity",
+            "stem": "geographic expedition",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#locative",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Sport Competition Activity",
+            "stem": "german open"
+        },
+        {
+            "gltype": "Meet Activity",
+            "stem": "get together",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "gin rummy",
+            "head": 2
+        },
+        {
+            "gltype": "Inequality State",
+            "stem": "give and take",
+            "domain": "Catalog"
+        },
+        {
+            "gltype": "Glossitis",
+            "stem": "glossodynia exfoliativa",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "go fish",
+            "head": 2
+        },
+        {
+            "gltype": "Leave Activity",
+            "stem": "going away",
+            "head": 1
+        },
+        {
+            "gltype": "Positive Environment State",
+            "stem": "gold mine",
+            "head": 2
+        },
+        {
+            "gltype": "Sport Competition Activity",
+            "stem": "golden spike tour open",
+            "head": 4,
+            "domain": "Sports",
+            "features": {
+                "#possEntityName": true
+            }
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "golf lesson",
+            "head": 2
+        },
+        {
+            "gltype": "Large Amount",
+            "stem": "good deal"
+        },
+        {
+            "gltype": "Friendly Attitude",
+            "stem": "good fellowship",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Healthy",
+            "stem": "good health",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Cause",
+            "stem": "good luck",
+            "head": 2
+        },
+        {
+            "gltype": "Behave Well Activity",
+            "stem": "good manners",
+            "head": 2
+        },
+        {
+            "gltype": "Recreational Activity",
+            "stem": "good time",
+            "head": 2
+        },
+        {
+            "gltype": "Avoid Activity",
+            "stem": "goofing off",
+            "head": 2
+        },
+        {
+            "gltype": "No Importance Amount",
+            "stem": "goose egg",
+            "head": 2
+        },
+        {
+            "gltype": "Manner of Motion",
+            "stem": "goose step",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Monetary Transfer Activity",
+            "stem": "government interest",
+            "head": 2
+        },
+        {
+            "gltype": "Steal Activity",
+            "stem": "grand larceny",
+            "head": 2
+        },
+        {
+            "gltype": "Celebrate Activity",
+            "stem": "grand occasion",
+            "head": 2
+        },
+        {
+            "gltype": "Music Related Activity",
+            "stem": "grand opera",
+            "head": 2
+        },
+        {
+            "gltype": "Car Competition Activity",
+            "stem": "grand prix",
+            "domain": "Sports",
+            "features": {
+                "#nominalizationType": "Prize"
+            }
+        },
+        {
+            "gltype": "Car Competition Activity",
+            "stem": "grands prix",
+            "domain": "Sports",
+            "features": {
+                "#nominalizationType": "Prize"
+            }
+        },
+        {
+            "gltype": "Large Amount",
+            "stem": "great deal"
+        },
+        {
+            "gltype": "Battle Activity",
+            "stem": "great revolt",
+            "roles": {
+                "#ppRole1": "#coAgent",
+                "#ppHead1": "for"
+            },
+            "features": {
+                "#possEntityName": true,
+                "#name": "Great Revolt"
+            }
+        },
+        {
+            "gltype": "Recreational Activity",
+            "stem": "great time",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "green monkey disease",
+            "head": 3
+        },
+        {
+            "gltype": "Envy Activity",
+            "stem": "green-eyed monster",
+            "head": 2
+        },
+        {
+            "gltype": "Animal Racing Activity",
+            "stem": "greyhound racing"
+        },
+        {
+            "gltype": "Violate Norm Activity",
+            "stem": "gross negligence",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Celebrate Activity",
+            "stem": "groundbreaking ceremony",
+            "head": 2
+        },
+        {
+            "gltype": "Amount Relation",
+            "stem": "growth rate",
+            "head": 2
+        },
+        {
+            "gltype": "Play Game Activity",
+            "stem": "guessing game",
+            "head": 2
+        },
+        {
+            "gltype": "Tour Activity",
+            "stem": "guided tour",
+            "head": 2
+        },
+        {
+            "gltype": "Negotiate Activity",
+            "stem": "gunboat diplomacy",
+            "head": 2
+        },
+        {
+            "gltype": "Favorable Expression",
+            "stem": "gung ho"
+        },
+        {
+            "gltype": "Sport Activity",
+            "stem": "hammer throw",
+            "head": 2
+        },
+        {
+            "gltype": "Company Distribute Activity",
+            "stem": "handing over",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Cause",
+            "stem": "happy chance",
+            "head": 2
+        },
+        {
+            "gltype": "Play Game Activity",
+            "stem": "hare and hounds",
+            "head": 3
+        },
+        {
+            "gltype": "Farming Activity",
+            "stem": "harvest home",
+            "head": 2
+        },
+        {
+            "gltype": "Cold and Flu",
+            "stem": "head cold",
+            "head": 2
+        },
+        {
+            "gltype": "Advice Activity",
+            "stem": "heads up",
+            "head": 1
+        },
+        {
+            "gltype": "Cause Improve Health Activity",
+            "stem": "health habit",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "hearing impairment",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "hearing loss",
+            "head": 2
+        },
+        {
+            "gltype": "Heart Disease",
+            "stem": "heart attack",
+            "domain": "Medical"
+        },
+        {
+            "gltype": "Heart Disease",
+            "stem": "heart disease",
+            "head": 2
+        },
+        {
+            "gltype": "Heart Surgery",
+            "stem": "heart surgery",
+            "head": 2
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "hebephrenic schizophrenia",
+            "head": 2
+        },
+        {
+            "gltype": "Behave Violently Activity",
+            "stem": "hell raising"
+        },
+        {
+            "gltype": "Haemophilia",
+            "stem": "hemophilia a",
+            "head": 2
+        },
+        {
+            "gltype": "Haemophilia",
+            "stem": "hemophilia b",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "hemorrhagic septicemia",
+            "head": 2
+        },
+        {
+            "gltype": "Hepatitis",
+            "stem": "hepatitis a"
+        },
+        {
+            "gltype": "Hepatitis",
+            "stem": "hepatitis b"
+        },
+        {
+            "gltype": "Hepatitis",
+            "stem": "hepatitis c"
+        },
+        {
+            "gltype": "Hepatitis",
+            "stem": "hepatitis delta"
+        },
+        {
+            "gltype": "Hepatitis",
+            "stem": "hepatitis non-a non-b"
+        },
+        {
+            "gltype": "Play Game Activity",
+            "stem": "hide and seek",
+            "domain": "Kids",
+            "features": {
+                "#PossEntityName": true
+            }
+        },
+        {
+            "gltype": "Medical Cleaning Activity",
+            "stem": "high colonic",
+            "head": 2
+        },
+        {
+            "gltype": "Track-and-Field Activity",
+            "stem": "high jump",
+            "head": 2
+        },
+        {
+            "gltype": "Christian Ceremony Activity",
+            "stem": "high mass",
+            "features": {
+                "#possEntityName": true,
+                "#name": "High Mass"
+            }
+        },
+        {
+            "gltype": "Positive Quality Activity",
+            "stem": "high quality",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "higher education",
+            "head": 2
+        },
+        {
+            "gltype": "Audit Activity",
+            "stem": "historic cost accounting",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Assessment Activity",
+            "stem": "history taking",
+            "domain": "Medical"
+        },
+        {
+            "gltype": "Hockey Activity",
+            "stem": "hockey game",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "hog cholera",
+            "head": 2
+        },
+        {
+            "gltype": "Goal",
+            "stem": "holy grail",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Buy Product Activity",
+            "stem": "home run",
+            "head": 2
+        },
+        {
+            "gltype": "Baseball Activity",
+            "stem": "home run",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Baseball Activity",
+            "stem": "home run"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "hoof-and-mouth disease",
+            "head": 2
+        },
+        {
+            "gltype": "Basketball Activity",
+            "stem": "hook shot",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Living Entity Reproductive Process",
+            "stem": "horse breeding"
+        },
+        {
+            "gltype": "Animal Racing Activity",
+            "stem": "horse racing"
+        },
+        {
+            "gltype": "Horse Riding Activity",
+            "stem": "horseback riding"
+        },
+        {
+            "gltype": "Cause Improve Health Activity",
+            "stem": "hospital care",
+            "head": 2
+        },
+        {
+            "gltype": "Large Amount",
+            "stem": "host of",
+            "head": 1
+        },
+        {
+            "gltype": "Capture Activity",
+            "stem": "hostile takeover",
+            "head": 2
+        },
+        {
+            "gltype": "Other Inflammation",
+            "stem": "hot flash",
+            "head": 2
+        },
+        {
+            "gltype": "Capture Activity",
+            "stem": "house arrest"
+        },
+        {
+            "gltype": "Familiarity Marker",
+            "stem": "household name",
+            "head": 2
+        },
+        {
+            "gltype": "Other Inflammation",
+            "stem": "housemaid''s knee",
+            "head": 2
+        },
+        {
+            "gltype": "Behave Activity",
+            "stem": "human nature",
+            "head": 2
+        },
+        {
+            "gltype": "Manage Activity",
+            "stem": "human resource management",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Manage Activity",
+            "stem": "human resources development",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Large Amount",
+            "stem": "hundred of thousand",
+            "head": 3,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Privative Consume Nourishment Activity",
+            "stem": "hunger strike",
+            "head": 2
+        },
+        {
+            "gltype": "Travel Activity",
+            "stem": "hunting expedition",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#locative",
+                "#ppHead1": "in"
+            }
+        },
+        {
+            "gltype": "Amount Relation",
+            "stem": "hurdle rate",
+            "head": 2
+        },
+        {
+            "gltype": "Active State",
+            "stem": "hustle and bustle",
+            "domain": "Kids",
+            "features": {
+                "#PossEntityName": true
+            }
+        },
+        {
+            "gltype": "Accounting Activity",
+            "stem": "hybrid method",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Fish Activity",
+            "stem": "ice fishing"
+        },
+        {
+            "gltype": "Hockey Activity",
+            "stem": "ice hockey",
+            "head": 2
+        },
+        {
+            "gltype": "Skate Activity",
+            "stem": "ice skating"
+        },
+        {
+            "gltype": "Weather Event",
+            "stem": "ice storm",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Name Activity",
+            "stem": "identification number",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "idiopathic thrombocytopenic purpura",
+            "head": 3
+        },
+        {
+            "gltype": "Violate Norm Activity",
+            "stem": "ill service",
+            "head": 2
+        },
+        {
+            "gltype": "Violate Norm Activity",
+            "stem": "ill turn",
+            "head": 2
+        },
+        {
+            "gltype": "Enmity",
+            "stem": "ill will",
+            "head": 2
+        },
+        {
+            "gltype": "Allergy",
+            "stem": "immediate allergy",
+            "head": 2
+        },
+        {
+            "gltype": "Begin Activity",
+            "stem": "in the wake of"
+        },
+        {
+            "gltype": "Contact Activity",
+            "stem": "in touch",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "with"
+            }
+        },
+        {
+            "gltype": "Skate Activity",
+            "stem": "in-line skating"
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "income bracket",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "indian tick fever",
+            "features": {
+                "#possEntityName": true,
+                "#name": "Indian Tick Fever"
+            }
+        },
+        {
+            "gltype": "Car Competition Activity",
+            "stem": "indianapolis 500",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Positive Influence Activity",
+            "stem": "inducement payment",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "infectious disease",
+            "head": 2
+        },
+        {
+            "gltype": "Hepatitis",
+            "stem": "infectious hepatitis"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "inflammatory disease",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "inherited disease",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "inherited disorder",
+            "head": 2
+        },
+        {
+            "gltype": "Violate Norm Activity",
+            "stem": "inside job",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Communication Process",
+            "stem": "inside story",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "on"
+            }
+        },
+        {
+            "gltype": "Repair Activity",
+            "stem": "inspection and repair",
+            "head": 3
+        },
+        {
+            "gltype": "Accounting Activity",
+            "stem": "installment method",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Owing Activity",
+            "stem": "insurance premium",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Improve Health Activity",
+            "stem": "intensive care",
+            "head": 2
+        },
+        {
+            "gltype": "Communication Process",
+            "stem": "inter-group communication",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "with"
+            }
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "interest rate",
+            "head": 2
+        },
+        {
+            "gltype": "Airplane Travel Activity",
+            "stem": "international flight",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#locative",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Violate Norm Activity",
+            "stem": "invasion of privacy",
+            "head": 3
+        },
+        {
+            "gltype": "Invest Activity",
+            "stem": "investment banking"
+        },
+        {
+            "gltype": "Monetary Transfer Activity",
+            "stem": "involuntary conversion",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Depression",
+            "stem": "involutional depression",
+            "head": 2
+        },
+        {
+            "gltype": "Colitis",
+            "stem": "irritable bowel syndrome",
+            "head": 3
+        },
+        {
+            "gltype": "Party Activity",
+            "stem": "jazz festival",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "jet stream",
+            "head": 2
+        },
+        {
+            "gltype": "Manage Activity",
+            "stem": "job design",
+            "head": 2
+        },
+        {
+            "gltype": "Business Activity",
+            "stem": "job regulation",
+            "head": 2
+        },
+        {
+            "gltype": "Search Job Activity",
+            "stem": "job search",
+            "head": 2
+        },
+        {
+            "gltype": "Obligation State",
+            "stem": "joint liability",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Residence Relation",
+            "stem": "joint tenancy",
+            "head": 2
+        },
+        {
+            "gltype": "Condemn Activity",
+            "stem": "judgment of conviction",
+            "head": 3
+        },
+        {
+            "gltype": "Legal Activity",
+            "stem": "judicial review",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Basketball Activity",
+            "stem": "jump shot",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "jungle rot",
+            "head": 2
+        },
+        {
+            "gltype": "Legal Activity",
+            "stem": "jury duty",
+            "domain": "Catalog"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "juvenile amaurotic idiocy",
+            "head": 3
+        },
+        {
+            "gltype": "Violate Norm Activity",
+            "stem": "juvenile delinquency",
+            "head": 2
+        },
+        {
+            "gltype": "Skin Pathology",
+            "stem": "juvenile wart",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "kenya fever",
+            "features": {
+                "#possEntityName": true,
+                "#name": "Kenya Fever"
+            }
+        },
+        {
+            "gltype": "Disease",
+            "stem": "kidney disease",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "kidney failure",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "king''s evil",
+            "head": 2
+        },
+        {
+            "gltype": "Kinship Relation",
+            "stem": "kinship by marriage",
+            "head": 3
+        },
+        {
+            "gltype": "Battle Activity",
+            "stem": "knife fight",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "for"
+            }
+        },
+        {
+            "gltype": "Hit with Damaging Purpose",
+            "stem": "knife thrust",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "knock rummy",
+            "head": 2
+        },
+        {
+            "gltype": "Manage Activity",
+            "stem": "knowledge management",
+            "head": 2
+        },
+        {
+            "gltype": "Professional Activity",
+            "stem": "labour force",
+            "head": 2
+        },
+        {
+            "gltype": "Professional Activity",
+            "stem": "labour market",
+            "head": 2
+        },
+        {
+            "gltype": "Intolerance",
+            "stem": "lactose intolerance",
+            "head": 2
+        },
+        {
+            "gltype": "Intolerance",
+            "stem": "lactose intolerant",
+            "head": 2
+        },
+        {
+            "gltype": "Favorable Expression",
+            "stem": "land ho"
+        },
+        {
+            "gltype": "Grow Plant Activity",
+            "stem": "landscape gardening"
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "language lesson",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "language teaching"
+        },
+        {
+            "gltype": "Bookkeeping Activity",
+            "stem": "last in , first out",
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Cheap Price",
+            "stem": "last minute deal",
+            "head": 3,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "on"
+            }
+        },
+        {
+            "gltype": "Name Activity",
+            "stem": "last name",
+            "domain": "Science"
+        },
+        {
+            "gltype": "Age",
+            "stem": "latency period",
+            "head": 2
+        },
+        {
+            "gltype": "Age",
+            "stem": "latency phase",
+            "head": 2
+        },
+        {
+            "gltype": "Age",
+            "stem": "latency stage",
+            "head": 2
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "latent schizophrenia",
+            "head": 2
+        },
+        {
+            "gltype": "Decorate Activity",
+            "stem": "laurel wreath",
+            "head": 2
+        },
+        {
+            "gltype": "Enforce Norm Activity",
+            "stem": "law enforcement",
+            "head": 2
+        },
+        {
+            "gltype": "Bowling Activity",
+            "stem": "lawn bowling"
+        },
+        {
+            "gltype": "Tennis Activity",
+            "stem": "lawn tennis",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Communication Process",
+            "stem": "lawyer-client privilege",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Superiority State",
+            "stem": "leading edge",
+            "head": 2
+        },
+        {
+            "gltype": "Learn Activity",
+            "stem": "learning curve",
+            "head": 2
+        },
+        {
+            "gltype": "Learn Activity",
+            "stem": "learning process",
+            "head": 2
+        },
+        {
+            "gltype": "Lease Activity",
+            "stem": "lease-option agreement",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Absent State",
+            "stem": "leave of absence",
+            "head": 1
+        },
+        {
+            "gltype": "Violate Norm Activity",
+            "stem": "legal injury",
+            "head": 2
+        },
+        {
+            "gltype": "Drug Amount Value",
+            "stem": "lethal dose",
+            "head": 2
+        },
+        {
+            "gltype": "Encephalitis",
+            "stem": "lethargic encephalitis",
+            "head": 2
+        },
+        {
+            "gltype": "Existence State",
+            "stem": "life cycle",
+            "head": 2
+        },
+        {
+            "gltype": "Existence State",
+            "stem": "life cycle",
+            "head": 2
+        },
+        {
+            "gltype": "Existence State",
+            "stem": "life eternal",
+            "head": 2
+        },
+        {
+            "gltype": "Expect Activity",
+            "stem": "life expectancy",
+            "head": 2
+        },
+        {
+            "gltype": "Existence State",
+            "stem": "life history",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Condemn Activity",
+            "stem": "life sentence",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "light air",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "light breeze",
+            "head": 2
+        },
+        {
+            "gltype": "Create Material Entity Activity",
+            "stem": "light manufacturing"
+        },
+        {
+            "gltype": "Audit Activity",
+            "stem": "limited audit",
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Baseball Activity",
+            "stem": "line double",
+            "head": 2
+        },
+        {
+            "gltype": "Kinship Relation",
+            "stem": "line of descent",
+            "head": 3
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "line squall",
+            "head": 2
+        },
+        {
+            "gltype": "Weather Event",
+            "stem": "line storm",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Baseball Activity",
+            "stem": "line-drive double",
+            "head": 2
+        },
+        {
+            "gltype": "Dance Activity",
+            "stem": "lion dance",
+            "head": 2
+        },
+        {
+            "gltype": "Artist Performance Activity",
+            "stem": "live art",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "liver disease",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "liver rot",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "local anaesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "local anesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Classify Activity",
+            "stem": "locator number",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "loco disease",
+            "head": 2
+        },
+        {
+            "gltype": "Software Programming Activity",
+            "stem": "logic programming"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "london inter-bank offered rate",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Airplane Travel Activity",
+            "stem": "long haul",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Track-and-Field Activity",
+            "stem": "long jump",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "long whist",
+            "head": 2
+        },
+        {
+            "gltype": "See Activity",
+            "stem": "looking at",
+            "head": 2
+        },
+        {
+            "gltype": "Produce Sound Activity",
+            "stem": "loud noise",
+            "head": 2
+        },
+        {
+            "gltype": "Romantic Human Relational Process",
+            "stem": "love affair",
+            "head": 2
+        },
+        {
+            "gltype": "Celebrate Activity",
+            "stem": "love feast",
+            "head": 2
+        },
+        {
+            "gltype": "Marry Activity",
+            "stem": "love match",
+            "head": 2
+        },
+        {
+            "gltype": "Christian Ceremony Activity",
+            "stem": "low mass",
+            "features": {
+                "#possEntityName": true,
+                "#name": "Low Mass"
+            }
+        },
+        {
+            "gltype": "Underpay Activity",
+            "stem": "low price",
+            "head": 2
+        },
+        {
+            "gltype": "Negative Quality Activity",
+            "stem": "low quality",
+            "head": 2
+        },
+        {
+            "gltype": "Sport Competition Activity",
+            "stem": "lpga electrolux usa championship"
+        },
+        {
+            "gltype": "Amount Relation",
+            "stem": "lump sum",
+            "head": 2
+        },
+        {
+            "gltype": "Meet Activity",
+            "stem": "lunch meeting"
+        },
+        {
+            "gltype": "Meet Activity",
+            "stem": "luncheon meeting"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "lupus erythematosus",
+            "head": 2
+        },
+        {
+            "gltype": "Curiosity Attitude",
+            "stem": "lust for learning"
+        },
+        {
+            "gltype": "Depression",
+            "stem": "major depressive episode",
+            "head": 3
+        },
+        {
+            "gltype": "Surgical Procedure",
+            "stem": "major surgery",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "mal de mer",
+            "head": 3
+        },
+        {
+            "gltype": "Group-based Dislike Activity",
+            "stem": "male chauvinism",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "malignant neoplasm",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "malignant tumor",
+            "head": 2
+        },
+        {
+            "gltype": "Financial Planning",
+            "stem": "management accounting",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "management fee",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Positive Environment State",
+            "stem": "manna from heaven",
+            "head": 3
+        },
+        {
+            "gltype": "Bookkeeping Activity",
+            "stem": "manufacturing basis",
+            "head": 2,
+            "domain": "Business"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "manufacturing overhead",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "maple syrup urine disease",
+            "head": 4
+        },
+        {
+            "gltype": "Disease",
+            "stem": "marble bones disease",
+            "head": 3
+        },
+        {
+            "gltype": "Disease",
+            "stem": "marburg disease",
+            "features": {
+                "#possEntityName": true,
+                "#name": "Marburg Disease"
+            }
+        },
+        {
+            "gltype": "Disease",
+            "stem": "marburg-ebola disease",
+            "features": {
+                "#possEntityName": true,
+                "#name": "Marburg-ebola Disease"
+            }
+        },
+        {
+            "gltype": "Party Activity",
+            "stem": "mardi gras",
+            "head": 2
+        },
+        {
+            "gltype": "Other Inflammation",
+            "stem": "marie-strumpell disease",
+            "head": 2,
+            "features": {
+                "#possEntityName": "Disease"
+            }
+        },
+        {
+            "gltype": "Business Activity",
+            "stem": "market entry",
+            "head": 2
+        },
+        {
+            "gltype": "Grow Plant Activity",
+            "stem": "market gardening"
+        },
+        {
+            "gltype": "Business Activity",
+            "stem": "market research",
+            "head": 2
+        },
+        {
+            "gltype": "Business Activity",
+            "stem": "market risk",
+            "head": 2
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "market value",
+            "head": 2
+        },
+        {
+            "gltype": "Marry Activity",
+            "stem": "marriage of convenience",
+            "head": 3,
+            "roles": {
+                "#ppRole1": "#coAgent",
+                "#ppHead1": "for"
+            }
+        },
+        {
+            "gltype": "Disease",
+            "stem": "marseilles fever",
+            "features": {
+                "#possEntityName": true,
+                "#name": "Marseilles Fever"
+            }
+        },
+        {
+            "gltype": "Martial Arts Activity",
+            "stem": "martial art",
+            "head": 2
+        },
+        {
+            "gltype": "Marketing",
+            "stem": "mass marketing"
+        },
+        {
+            "gltype": "Murder Activity",
+            "stem": "mass murder",
+            "head": 2
+        },
+        {
+            "gltype": "Sport Competition Activity",
+            "stem": "master series",
+            "domain": "Sports",
+            "features": {
+                "#possEntityName": true
+            }
+        },
+        {
+            "gltype": "Absent State",
+            "stem": "maternity leave",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "mcardle''s disease",
+            "features": {
+                "#possEntityName": true,
+                "#name": "Mcardle''s Disease"
+            }
+        },
+        {
+            "gltype": "Agree Activity",
+            "stem": "meeting of minds",
+            "head": 3,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "for"
+            }
+        },
+        {
+            "gltype": "Disease",
+            "stem": "meniere''s disease",
+            "features": {
+                "#possEntityName": true,
+                "#name": "Meniere''s Disease"
+            }
+        },
+        {
+            "gltype": "Goal",
+            "stem": "mens rea",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Other Measurement",
+            "stem": "mental measurement",
+            "head": 2
+        },
+        {
+            "gltype": "Dissatisfaction State",
+            "stem": "mental suffering",
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Other Measurement",
+            "stem": "mental test",
+            "head": 2
+        },
+        {
+            "gltype": "Other Measurement",
+            "stem": "mental testing"
+        },
+        {
+            "gltype": "Murder Activity",
+            "stem": "mercy killing"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "metastatic tumor",
+            "head": 2
+        },
+        {
+            "gltype": "Other Measurement",
+            "stem": "meter reading"
+        },
+        {
+            "gltype": "Name Activity",
+            "stem": "middle name",
+            "domain": "Science"
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "middle-ear deafness",
+            "head": 2
+        },
+        {
+            "gltype": "Celebrate Activity",
+            "stem": "military ceremony",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "milk sickness",
+            "head": 2
+        },
+        {
+            "gltype": "Surgical Procedure",
+            "stem": "minor surgery",
+            "head": 2
+        },
+        {
+            "gltype": "Equality State",
+            "stem": "mirror image",
+            "head": 2
+        },
+        {
+            "gltype": "Farming Activity",
+            "stem": "mixed farming"
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "moderate breeze",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "moderate gale",
+            "head": 2
+        },
+        {
+            "gltype": "Glossitis",
+            "stem": "moeller''s glossitis",
+            "head": 2
+        },
+        {
+            "gltype": "Financial Planning",
+            "stem": "money management",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "moon blindness",
+            "head": 2
+        },
+        {
+            "gltype": "Cause End Activity",
+            "stem": "mop up",
+            "head": 2
+        },
+        {
+            "gltype": "Assistance Activity",
+            "stem": "morale building",
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "for"
+            }
+        },
+        {
+            "gltype": "Disease",
+            "stem": "motion sickness",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "motion sickness"
+        },
+        {
+            "gltype": "Mountain Climbing Activity",
+            "stem": "mountain climbing"
+        },
+        {
+            "gltype": "Colitis",
+            "stem": "mucous colitis",
+            "head": 2
+        },
+        {
+            "gltype": "Grooming Activity",
+            "stem": "mud bath",
+            "head": 2
+        },
+        {
+            "gltype": "Psychological Disorder",
+            "stem": "multiple personality disorder"
+        },
+        {
+            "gltype": "Condemn Activity",
+            "stem": "murder conviction",
+            "head": 2
+        },
+        {
+            "gltype": "Positive Physical Condition",
+            "stem": "muscle tone",
+            "domain": "Health"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "muscular dystrophy",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "music lesson",
+            "head": 2
+        },
+        {
+            "gltype": "Friendly Attitude",
+            "stem": "mutual affection",
+            "head": 2
+        },
+        {
+            "gltype": "Inconsistent Relation",
+            "stem": "mutual exclusiveness",
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Friendly Attitude",
+            "stem": "mutual understanding"
+        },
+        {
+            "gltype": "Leukaemia",
+            "stem": "myeloid leukemia",
+            "head": 2
+        },
+        {
+            "gltype": "Carditis",
+            "stem": "myocardial inflammation",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Possession State",
+            "stem": "narrow means",
+            "head": 2
+        },
+        {
+            "gltype": "History Process",
+            "stem": "natural history",
+            "head": 2
+        },
+        {
+            "gltype": "State of Nature",
+            "stem": "natural state",
+            "head": 2
+        },
+        {
+            "gltype": "Appreciate Activity",
+            "stem": "ne plus ultra",
+            "head": 1,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "near gale",
+            "head": 2
+        },
+        {
+            "gltype": "Enteritis",
+            "stem": "necrotizing enteritis",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "necrotizing enterocolitis",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "nerve block anaesthesia",
+            "head": 3
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "nerve block anesthesia",
+            "head": 3
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "nerve deafness",
+            "head": 2
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "net present value",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "net worth",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Depression",
+            "stem": "neurotic depression",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "nevoid elephantiasis",
+            "head": 2
+        },
+        {
+            "gltype": "Sport Activity",
+            "stem": "new orleans classic",
+            "domain": "Sports",
+            "features": {
+                "#possEntityName": true
+            }
+        },
+        {
+            "gltype": "Disease",
+            "stem": "newcastle disease",
+            "features": {
+                "#possEntityName": true,
+                "#name": "Newcastle Disease"
+            }
+        },
+        {
+            "gltype": "Cutting Edge",
+            "stem": "next generation"
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "night blindness",
+            "head": 2
+        },
+        {
+            "gltype": "Official Approve Activity",
+            "stem": "nihil obstat",
+            "head": 2
+        },
+        {
+            "gltype": "Incoherent Reasoning",
+            "stem": "non sequitur",
+            "head": 2
+        },
+        {
+            "gltype": "Hepatitis",
+            "stem": "non-a non-b hepatitis"
+        },
+        {
+            "gltype": "Inequality State",
+            "stem": "non-arm''s length",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "non-formal education",
+            "head": 2
+        },
+        {
+            "gltype": "Sleep State",
+            "stem": "nonrapid eye movement sleep",
+            "head": 4
+        },
+        {
+            "gltype": "Owing Activity",
+            "stem": "nonrecourse debt",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Ownership Relation",
+            "stem": "nonrecovery property",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Airplane Travel Activity",
+            "stem": "nonstop flight",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#locative",
+                "#ppHead1": "to"
+            }
+        },
+        {
+            "gltype": "Conformity Relation",
+            "stem": "normal condition",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "north wind",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "northwest wind",
+            "head": 2
+        },
+        {
+            "gltype": "Plastic Surgery",
+            "stem": "nose job",
+            "head": 2
+        },
+        {
+            "gltype": "Write Activity",
+            "stem": "note taking",
+            "domain": "Language"
+        },
+        {
+            "gltype": "Sleep State",
+            "stem": "nrem sleep",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Give Weapon Activity",
+            "stem": "nuclear disarmament",
+            "head": 2
+        },
+        {
+            "gltype": "Succeed Activity",
+            "stem": "number one",
+            "domain": "Health"
+        },
+        {
+            "gltype": "Fundamental Relation",
+            "stem": "nuts and bolts",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Residence Relation",
+            "stem": "occupancy in common",
+            "head": 3
+        },
+        {
+            "gltype": "Cause Improve Health Activity",
+            "stem": "occupational therapy",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Political Change",
+            "stem": "october revolution",
+            "head": 2
+        },
+        {
+            "gltype": "Confirm Activity",
+            "stem": "odd-even check",
+            "head": 2
+        },
+        {
+            "gltype": "Extract Resource",
+            "stem": "oil rig",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "old sledge",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "olfactory impairment",
+            "head": 2
+        },
+        {
+            "gltype": "Sport Competition Activity",
+            "stem": "olympic game",
+            "head": 2
+        },
+        {
+            "gltype": "Obligation State",
+            "stem": "on duty",
+            "head": 2
+        },
+        {
+            "gltype": "Directed Motion",
+            "stem": "onward motion",
+            "head": 2
+        },
+        {
+            "gltype": "Sport Competition Activity",
+            "stem": "open final",
+            "domain": "Sports",
+            "features": {
+                "#possEntityName": true
+            }
+        },
+        {
+            "gltype": "Heart Surgery",
+            "stem": "open-heart surgery",
+            "head": 2
+        },
+        {
+            "gltype": "Extract Resource",
+            "stem": "opencast mining"
+        },
+        {
+            "gltype": "Cause Begin Activity",
+            "stem": "opening move",
+            "head": 2
+        },
+        {
+            "gltype": "Begin Activity",
+            "stem": "opening move",
+            "head": 2
+        },
+        {
+            "gltype": "Comic Opera",
+            "stem": "opera bouffe",
+            "head": 2
+        },
+        {
+            "gltype": "Comic Opera",
+            "stem": "opera comique",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "operating costs",
+            "domain": "Catalog"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "operating expense",
+            "head": 2
+        },
+        {
+            "gltype": "Age",
+            "stem": "oral phase",
+            "head": 2
+        },
+        {
+            "gltype": "Age",
+            "stem": "oral stage",
+            "head": 2
+        },
+        {
+            "gltype": "Amount Relation",
+            "stem": "order quantity",
+            "head": 2
+        },
+        {
+            "gltype": "Conformity Relation",
+            "stem": "ordinary condition",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "orientation course",
+            "head": 2
+        },
+        {
+            "gltype": "Otitis",
+            "stem": "otitis externa",
+            "head": 2
+        },
+        {
+            "gltype": "Otitis",
+            "stem": "otitis interna",
+            "head": 2
+        },
+        {
+            "gltype": "Otitis",
+            "stem": "otitis media",
+            "head": 2
+        },
+        {
+            "gltype": "Sport Activity",
+            "stem": "outdoor game",
+            "head": 2
+        },
+        {
+            "gltype": "Sport Activity",
+            "stem": "outdoor sport",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "pancreatic fibrosis",
+            "head": 2
+        },
+        {
+            "gltype": "Fear Activity",
+            "stem": "panic attack",
+            "head": 2
+        },
+        {
+            "gltype": "Play Game Activity",
+            "stem": "paper chase",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "pappataci fever",
+            "head": 2
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "par value",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "paracervical block",
+            "head": 2
+        },
+        {
+            "gltype": "Sleep State",
+            "stem": "paradoxical sleep",
+            "head": 2
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "paranoic type schizophrenia",
+            "head": 3
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "paranoid schizophrenia",
+            "head": 2
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "paraphrenic schizophrenia",
+            "head": 2
+        },
+        {
+            "gltype": "Separate Activity",
+            "stem": "parceling out",
+            "head": 1,
+            "roles": {
+                "#ppHead1": "of",
+                "#subjectRole": "#externalArgument",
+                "#ppRole1": "#theme"
+            }
+        },
+        {
+            "gltype": "Confirm Activity",
+            "stem": "parity check",
+            "head": 2
+        },
+        {
+            "gltype": "Park Activity",
+            "stem": "parking lot"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "parrot disease",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "parrot fever",
+            "head": 2
+        },
+        {
+            "gltype": "Play Game Activity",
+            "stem": "party game",
+            "head": 2
+        },
+        {
+            "gltype": "Protest Activity",
+            "stem": "passive resistance",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Decrease Change of Price",
+            "stem": "patronage dividend",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Sleep Disorder",
+            "stem": "pavor nocturnus",
+            "head": 2
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "pay cut",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "pay cut",
+            "head": 2
+        },
+        {
+            "gltype": "Protest Activity",
+            "stem": "peace march",
+            "domain": "Kids",
+            "features": {
+                "#PossEntityName": true
+            }
+        },
+        {
+            "gltype": "Battle Activity",
+            "stem": "peasant''s revolt",
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "for"
+            },
+            "features": {
+                "#possEntityName": true,
+                "#name": "Peasant''s Revolt"
+            }
+        },
+        {
+            "gltype": "Disease",
+            "stem": "pelvic inflammatory disease",
+            "head": 3
+        },
+        {
+            "gltype": "Envy Activity",
+            "stem": "penis envy",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "penny ante poker",
+            "head": 3
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "penny ante",
+            "head": 2
+        },
+        {
+            "gltype": "Financial Planning",
+            "stem": "pension plan",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Amount Relation",
+            "stem": "per cent",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Artist Performance Activity",
+            "stem": "performance art",
+            "head": 2
+        },
+        {
+            "gltype": "Artist Performance Activity",
+            "stem": "performing art",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "periodontal disease",
+            "head": 2
+        },
+        {
+            "gltype": "Financial Planning",
+            "stem": "personal finance",
+            "head": 2
+        },
+        {
+            "gltype": "Behave Activity",
+            "stem": "personal manner",
+            "head": 2
+        },
+        {
+            "gltype": "Use Activity",
+            "stem": "personal use",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Ownership Relation",
+            "stem": "personal-use property",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Deceive Activity",
+            "stem": "perversion of truth",
+            "head": 2
+        },
+        {
+            "gltype": "Raise Activity",
+            "stem": "pet care",
+            "head": 2
+        },
+        {
+            "gltype": "Steal Activity",
+            "stem": "petit larceny",
+            "head": 2
+        },
+        {
+            "gltype": "Steal Activity",
+            "stem": "petty larceny",
+            "head": 2
+        },
+        {
+            "gltype": "Phobia",
+            "stem": "phobic disorder",
+            "head": 2
+        },
+        {
+            "gltype": "Phobia",
+            "stem": "phobic neurosis",
+            "head": 2
+        },
+        {
+            "gltype": "Kinship Relation",
+            "stem": "phylogenetic relation",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "physical education",
+            "domain": "Health"
+        },
+        {
+            "gltype": "Assessment Activity",
+            "stem": "pilot program",
+            "head": 2
+        },
+        {
+            "gltype": "Assessment Activity",
+            "stem": "pilot project",
+            "head": 2
+        },
+        {
+            "gltype": "Play Game Activity",
+            "stem": "pinball game",
+            "head": 2
+        },
+        {
+            "gltype": "Ping-Pong Activity",
+            "stem": "ping pong",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "pink disease",
+            "head": 2
+        },
+        {
+            "gltype": "Extract Resource",
+            "stem": "placer mining"
+        },
+        {
+            "gltype": "Boat Activity",
+            "stem": "plain sailing"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "plant disease",
+            "head": 2
+        },
+        {
+            "gltype": "Skin Pathology",
+            "stem": "plantar wart",
+            "head": 2
+        },
+        {
+            "gltype": "Plastic Surgery",
+            "stem": "plastic surgery",
+            "head": 2
+        },
+        {
+            "gltype": "Negotiate Activity",
+            "stem": "plea bargaining"
+        },
+        {
+            "gltype": "Travel Activity",
+            "stem": "pleasure trip",
+            "head": 2
+        },
+        {
+            "gltype": "Write Activity",
+            "stem": "poetic rhythm",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "poker game",
+            "head": 2
+        },
+        {
+            "gltype": "Track-and-Field Activity",
+            "stem": "pole jump",
+            "head": 2
+        },
+        {
+            "gltype": "Track-and-Field Activity",
+            "stem": "pole jumping"
+        },
+        {
+            "gltype": "Track-and-Field Activity",
+            "stem": "pole vault",
+            "head": 2
+        },
+        {
+            "gltype": "Track-and-Field Activity",
+            "stem": "pole vaulting"
+        },
+        {
+            "gltype": "Candidate Activity",
+            "stem": "political campaign",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "poor rate",
+            "head": 2
+        },
+        {
+            "gltype": "Change of Existence State",
+            "stem": "population shift",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "potato wart",
+            "head": 2
+        },
+        {
+            "gltype": "Child Training Activity",
+            "stem": "potty training"
+        },
+        {
+            "gltype": "Ability",
+            "stem": "power play",
+            "head": 2
+        },
+        {
+            "gltype": "Use Activity",
+            "stem": "practical application",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Miscelllaneous Surgical Procedure",
+            "stem": "prefrontal leucotomy",
+            "head": 2
+        },
+        {
+            "gltype": "Miscelllaneous Surgical Procedure",
+            "stem": "prefrontal lobotomy",
+            "head": 2
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "present value",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "prevailing wind",
+            "head": 2
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "price cut",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "price cut",
+            "head": 2
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "price cutting"
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "price cutting"
+        },
+        {
+            "gltype": "Appraise Activity",
+            "stem": "price mechanism",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Decrease Change of Price",
+            "stem": "price reduction",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "price rigidity",
+            "head": 2
+        },
+        {
+            "gltype": "Vote Activity",
+            "stem": "primary election",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Appraise Activity",
+            "stem": "prime cost",
+            "head": 2
+        },
+        {
+            "gltype": "Age",
+            "stem": "prime of life",
+            "head": 3
+        },
+        {
+            "gltype": "Play Game Activity",
+            "stem": "prisoner''s base",
+            "head": 2
+        },
+        {
+            "gltype": "Difficult State",
+            "stem": "problem area",
+            "head": 2
+        },
+        {
+            "gltype": "Practice Activity",
+            "stem": "problem set"
+        },
+        {
+            "gltype": "Find Solution",
+            "stem": "problem solving"
+        },
+        {
+            "gltype": "Boxing Activity",
+            "stem": "professional boxing"
+        },
+        {
+            "gltype": "Professional Activity",
+            "stem": "professional life",
+            "head": 2
+        },
+        {
+            "gltype": "Tennis Activity",
+            "stem": "professional tennis",
+            "head": 2
+        },
+        {
+            "gltype": "Wrestling Activity",
+            "stem": "professional wrestling"
+        },
+        {
+            "gltype": "Business Give Activity",
+            "stem": "profit sharing",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Trial Activity",
+            "stem": "promissory estoppel",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Other Measurement",
+            "stem": "psychometric test",
+            "head": 2
+        },
+        {
+            "gltype": "Depression",
+            "stem": "psychotic depression",
+            "head": 2
+        },
+        {
+            "gltype": "Psychological Disorder",
+            "stem": "psychotic disorder",
+            "head": 2
+        },
+        {
+            "gltype": "Business Activity",
+            "stem": "public affair",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "for"
+            }
+        },
+        {
+            "gltype": "Argue Activity",
+            "stem": "public debate",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "about"
+            }
+        },
+        {
+            "gltype": "Communication Process",
+            "stem": "public exposure",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Public Relations",
+            "stem": "public relation",
+            "head": 2,
+            "features": {
+                "#name": "public relations"
+            }
+        },
+        {
+            "gltype": "Professional Activity",
+            "stem": "public service",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "pudendal block",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "puff of air",
+            "head": 3
+        },
+        {
+            "gltype": "Disease",
+            "stem": "pullorum disease",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "pulmonary emphysema",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "purpura hemorrhagica",
+            "head": 2
+        },
+        {
+            "gltype": "Surgical Procedure",
+            "stem": "purse-string operation",
+            "head": 2
+        },
+        {
+            "gltype": "Murder Activity",
+            "stem": "putting to death",
+            "head": 3
+        },
+        {
+            "gltype": "Disease",
+            "stem": "pyorrhea alveolaris",
+            "head": 2
+        },
+        {
+            "gltype": "Optimize Activity",
+            "stem": "quality assurance",
+            "head": 2
+        },
+        {
+            "gltype": "Assessment Activity",
+            "stem": "quality assurance",
+            "head": 2
+        },
+        {
+            "gltype": "Manage Activity",
+            "stem": "quality circle",
+            "head": 1
+        },
+        {
+            "gltype": "Repair Activity",
+            "stem": "quick fix",
+            "head": 2
+        },
+        {
+            "gltype": "Manner of Motion",
+            "stem": "quick march",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Exchange Activity",
+            "stem": "quid pro quo",
+            "head": 3
+        },
+        {
+            "gltype": "Trial Activity",
+            "stem": "quo warranto",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "rabbit fever",
+            "head": 2
+        },
+        {
+            "gltype": "Murder Activity",
+            "stem": "race murder",
+            "head": 2
+        },
+        {
+            "gltype": "Murder Activity",
+            "stem": "racial extermination",
+            "head": 2
+        },
+        {
+            "gltype": "Segregation Activity",
+            "stem": "racial segregation",
+            "head": 2
+        },
+        {
+            "gltype": "Other Measurement",
+            "stem": "radio observation",
+            "head": 2
+        },
+        {
+            "gltype": "Commit Activity",
+            "stem": "rain check",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "for"
+            }
+        },
+        {
+            "gltype": "Behave Activity",
+            "stem": "raising hell",
+            "head": 2
+        },
+        {
+            "gltype": "Condemn Activity",
+            "stem": "rape conviction",
+            "head": 2
+        },
+        {
+            "gltype": "Sleep State",
+            "stem": "rapid eye movement sleep",
+            "head": 4
+        },
+        {
+            "gltype": "No Importance Amount",
+            "stem": "rat''s ass",
+            "head": 2
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "rate of return",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "raw throat",
+            "head": 2
+        },
+        {
+            "gltype": "Depression",
+            "stem": "reactive depression",
+            "head": 2
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "reactive schizophrenia",
+            "head": 2
+        },
+        {
+            "gltype": "Tennis Activity",
+            "stem": "real tennis",
+            "head": 2
+        },
+        {
+            "gltype": "Bookkeeping Activity",
+            "stem": "reapportionment basis",
+            "head": 2
+        },
+        {
+            "gltype": "Drug Amount Value",
+            "stem": "recall dose",
+            "head": 2
+        },
+        {
+            "gltype": "Repair Activity",
+            "stem": "recall notice"
+        },
+        {
+            "gltype": "Pay Activity",
+            "stem": "receipt in full",
+            "head": 3
+        },
+        {
+            "gltype": "Advice Activity",
+            "stem": "red light",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "red water",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Possession State",
+            "stem": "reduced circumstances",
+            "head": 2
+        },
+        {
+            "gltype": "Negative Polarity Report",
+            "stem": "reductio ad absurdum",
+            "head": 3
+        },
+        {
+            "gltype": "Confirm Activity",
+            "stem": "redundant check",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#goal",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "refresher course",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "regional anaesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "regional anesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Colitis",
+            "stem": "regional enteritis",
+            "head": 2
+        },
+        {
+            "gltype": "Celebrate Activity",
+            "stem": "religious ceremony",
+            "head": 2
+        },
+        {
+            "gltype": "Celebrate Activity",
+            "stem": "religious offering"
+        },
+        {
+            "gltype": "Celebrate Activity",
+            "stem": "religious rite",
+            "head": 2
+        },
+        {
+            "gltype": "Celebrate Activity",
+            "stem": "religious ritual",
+            "head": 2
+        },
+        {
+            "gltype": "Celebrate Activity",
+            "stem": "religious service",
+            "head": 2
+        },
+        {
+            "gltype": "Sleep State",
+            "stem": "rem sleep",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "renal failure",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "renal insufficiency",
+            "head": 2
+        },
+        {
+            "gltype": "Business Activity",
+            "stem": "research and development",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Investigate Activity",
+            "stem": "research work",
+            "head": 2
+        },
+        {
+            "gltype": "Ownership Relation",
+            "stem": "resource property",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "respiratory disease",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "respiratory disorder",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "retainer fee",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Depression",
+            "stem": "retarded depression",
+            "head": 2
+        },
+        {
+            "gltype": "Business Give Activity",
+            "stem": "return of capital",
+            "head": 3,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Monetary Take Activity",
+            "stem": "return on equity",
+            "head": 3,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Monetary Take Activity",
+            "stem": "return on investment",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Monetary Take Activity",
+            "stem": "revenue enhancement",
+            "head": 2
+        },
+        {
+            "gltype": "Overplus Amount",
+            "stem": "revenue surplus",
+            "head": 2
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "reverse split",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "reverse split",
+            "head": 2
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "reverse stock split",
+            "head": 3
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "reverse stock split",
+            "head": 3
+        },
+        {
+            "gltype": "Disease",
+            "stem": "rheumatoid spondylitis",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "rhizoctinia disease",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "riggs'' disease",
+            "features": {
+                "#possEntityName": true,
+                "#name": "Riggs'' Disease"
+            }
+        },
+        {
+            "gltype": "Configurational State",
+            "stem": "right bank",
+            "head": 2
+        },
+        {
+            "gltype": "Vote Activity",
+            "stem": "right to vote",
+            "head": 3
+        },
+        {
+            "gltype": "Invest Activity",
+            "stem": "risk arbitrage"
+        },
+        {
+            "gltype": "Murder Activity",
+            "stem": "ritual killing"
+        },
+        {
+            "gltype": "Behave Violently Activity",
+            "stem": "road rage",
+            "head": 2
+        },
+        {
+            "gltype": "Condemn Activity",
+            "stem": "robbery conviction",
+            "head": 2
+        },
+        {
+            "gltype": "Mountain Climbing Activity",
+            "stem": "rock climbing"
+        },
+        {
+            "gltype": "Behave Well Activity",
+            "stem": "role modelling"
+        },
+        {
+            "gltype": "Skate Activity",
+            "stem": "roller blading"
+        },
+        {
+            "gltype": "Skate Activity",
+            "stem": "roller skating"
+        },
+        {
+            "gltype": "Sport Activity",
+            "stem": "rome master series"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "root rot",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "rouge et noir",
+            "head": 3
+        },
+        {
+            "gltype": "Talk Activity",
+            "stem": "round table",
+            "domain": "Catalog"
+        },
+        {
+            "gltype": "Travel Activity",
+            "stem": "round trip",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "royal casino",
+            "head": 2
+        },
+        {
+            "gltype": "Party Activity",
+            "stem": "royal national eisteddfod",
+            "head": 3
+        },
+        {
+            "gltype": "Tennis Activity",
+            "stem": "royal tennis",
+            "head": 2
+        },
+        {
+            "gltype": "Cold and Flu",
+            "stem": "runny nose"
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "russian bank",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Political Change",
+            "stem": "russian revolution",
+            "head": 2
+        },
+        {
+            "gltype": "Vacation Activity",
+            "stem": "sabbatical leave",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "saddle sore",
+            "head": 2
+        },
+        {
+            "gltype": "Protect Activity",
+            "stem": "safety regulation",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "saint anthony''s fire",
+            "features": {
+                "#possEntityName": true,
+                "#name": "Saint Anthony''s Fire"
+            }
+        },
+        {
+            "gltype": "Advertise Activity",
+            "stem": "sale pitch",
+            "head": 1
+        },
+        {
+            "gltype": "Disease",
+            "stem": "sand crack",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "sandfly fever",
+            "head": 2
+        },
+        {
+            "gltype": "Fixed-income Investment",
+            "stem": "savings account",
+            "head": 2
+        },
+        {
+            "gltype": "Fixed-income Investment",
+            "stem": "savings rate",
+            "head": 2
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "schizophrenic disorder",
+            "head": 2
+        },
+        {
+            "gltype": "Schizophrenia",
+            "stem": "schizophrenic psychosis",
+            "head": 2
+        },
+        {
+            "gltype": "Social Phobia",
+            "stem": "school phobia",
+            "head": 2
+        },
+        {
+            "gltype": "Adventure Travel Activity",
+            "stem": "scouting trip",
+            "head": 2
+        },
+        {
+            "gltype": "Assessment Activity",
+            "stem": "screen test",
+            "head": 2
+        },
+        {
+            "gltype": "Dive Activity",
+            "stem": "scuba diving"
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "sea breeze",
+            "head": 2
+        },
+        {
+            "gltype": "Enforce Norm Activity",
+            "stem": "search and seizure",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "seasonal adjustment",
+            "head": 2
+        },
+        {
+            "gltype": "Age",
+            "stem": "second childhood",
+            "head": 2
+        },
+        {
+            "gltype": "Positive Quality Activity",
+            "stem": "second class",
+            "head": 2
+        },
+        {
+            "gltype": "Change of Mind",
+            "stem": "second thought",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "secondary education",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Privative Speech Act",
+            "stem": "security review",
+            "head": 2
+        },
+        {
+            "gltype": "Natural Earth Process",
+            "stem": "seismic disturbance",
+            "head": 2
+        },
+        {
+            "gltype": "Choose Activity",
+            "stem": "selection criterion",
+            "head": 2
+        },
+        {
+            "gltype": "Choose Activity",
+            "stem": "selection test",
+            "head": 2
+        },
+        {
+            "gltype": "Self Understanding",
+            "stem": "self assessment",
+            "head": 2,
+            "features": {
+                "#name": "self-assessment"
+            }
+        },
+        {
+            "gltype": "Certainty State",
+            "stem": "self confidence",
+            "head": 2,
+            "features": {
+                "#name": "self-confidence"
+            }
+        },
+        {
+            "gltype": "Behave Well Activity",
+            "stem": "self control",
+            "features": {
+                "#name": "self-control"
+            }
+        },
+        {
+            "gltype": "Battle Activity",
+            "stem": "self defence",
+            "head": 2,
+            "features": {
+                "#name": "self-defence"
+            }
+        },
+        {
+            "gltype": "Battle Activity",
+            "stem": "self defense",
+            "head": 2,
+            "features": {
+                "#name": "self-defense"
+            }
+        },
+        {
+            "gltype": "Certainty State",
+            "stem": "self esteem",
+            "head": 2,
+            "features": {
+                "#name": "self-esteem"
+            }
+        },
+        {
+            "gltype": "Hypnosis Activity",
+            "stem": "self hypnosis",
+            "head": 2,
+            "domain": "Health"
+        },
+        {
+            "gltype": "Improve Activity",
+            "stem": "self improvement",
+            "head": 2,
+            "features": {
+                "#name": "self-improvement"
+            }
+        },
+        {
+            "gltype": "Lead Activity",
+            "stem": "self leadership",
+            "head": 2,
+            "features": {
+                "#name": "self-leadership"
+            }
+        },
+        {
+            "gltype": "Manage Activity",
+            "stem": "self management",
+            "head": 2
+        },
+        {
+            "gltype": "Monitor Activity",
+            "stem": "self monitoring",
+            "features": {
+                "#name": "self-monitoring"
+            }
+        },
+        {
+            "gltype": "Renewal Activity",
+            "stem": "self renewal",
+            "head": 2,
+            "features": {
+                "#name": "self-renewal"
+            }
+        },
+        {
+            "gltype": "Learn Activity",
+            "stem": "self study",
+            "features": {
+                "#name": "self-study"
+            }
+        },
+        {
+            "gltype": "Privative Membership Relation",
+            "stem": "self sufficiency",
+            "head": 2,
+            "features": {
+                "#name": "self-sufficiency"
+            }
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "self teaching",
+            "features": {
+                "#name": "self-teaching"
+            }
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "sensorineural hearing loss",
+            "head": 3
+        },
+        {
+            "gltype": "Allergy",
+            "stem": "serum disease",
+            "head": 2
+        },
+        {
+            "gltype": "Hepatitis",
+            "stem": "serum hepatitis"
+        },
+        {
+            "gltype": "Allergy",
+            "stem": "serum sickness",
+            "head": 2
+        },
+        {
+            "gltype": "Travel Activity",
+            "stem": "service call",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "service charge",
+            "head": 2
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "service cutback",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "service cutback",
+            "head": 2
+        },
+        {
+            "gltype": "Assistance Activity",
+            "stem": "service line",
+            "head": 2
+        },
+        {
+            "gltype": "Obligation State",
+            "stem": "several liability",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Romantic Appreciate Activity",
+            "stem": "sex appeal",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Abstain From Sexual Activity",
+            "stem": "sexual abstention",
+            "head": 2
+        },
+        {
+            "gltype": "Sexual Assault Activity",
+            "stem": "sexual assault",
+            "head": 2
+        },
+        {
+            "gltype": "Sexual Activity",
+            "stem": "sexual union",
+            "head": 2
+        },
+        {
+            "gltype": "Stock Market Activity",
+            "stem": "share increase",
+            "head": 2
+        },
+        {
+            "gltype": "Acquire Activity",
+            "stem": "shell collecting"
+        },
+        {
+            "gltype": "Other Inflammation",
+            "stem": "shin splints",
+            "head": 2
+        },
+        {
+            "gltype": "Company Distribute Activity",
+            "stem": "ship ground",
+            "head": 2
+        },
+        {
+            "gltype": "Surgical Procedure",
+            "stem": "shirodkar''s operation",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Self Contain Relation",
+            "stem": "shock absorber"
+        },
+        {
+            "gltype": "Negative Polarity Report",
+            "stem": "short shrift",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "short whist",
+            "head": 2
+        },
+        {
+            "gltype": "Track-and-Field Activity",
+            "stem": "shot put",
+            "head": 2
+        },
+        {
+            "gltype": "Trial Activity",
+            "stem": "show trial",
+            "head": 2
+        },
+        {
+            "gltype": "Bathe Activity",
+            "stem": "shower bath",
+            "head": 2
+        },
+        {
+            "gltype": "Absent State",
+            "stem": "sick leave"
+        },
+        {
+            "gltype": "Effect of Causation",
+            "stem": "side effect",
+            "head": 2
+        },
+        {
+            "gltype": "Weather Event",
+            "stem": "silver storm",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Simple Phobia",
+            "stem": "simple phobia",
+            "head": 2
+        },
+        {
+            "gltype": "Ski Activity",
+            "stem": "ski jumping"
+        },
+        {
+            "gltype": "Basketball Activity",
+            "stem": "slam dunk",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Sleep Disorder",
+            "stem": "sleep apnea",
+            "head": 2
+        },
+        {
+            "gltype": "Sleep Disorder",
+            "stem": "sleep disorder",
+            "head": 2
+        },
+        {
+            "gltype": "Encephalitis",
+            "stem": "sleeping sickness",
+            "head": 2
+        },
+        {
+            "gltype": "Encephalitis",
+            "stem": "sleepy sickness",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Possession State",
+            "stem": "slender means",
+            "head": 2
+        },
+        {
+            "gltype": "Cheap Price",
+            "stem": "small budget",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "snow eater",
+            "head": 2
+        },
+        {
+            "gltype": "Weather Event",
+            "stem": "snow flurry",
+            "head": 2
+        },
+        {
+            "gltype": "Agree Activity",
+            "stem": "social contract",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "for"
+            }
+        },
+        {
+            "gltype": "Social Phobia",
+            "stem": "social phobia",
+            "head": 2
+        },
+        {
+            "gltype": "Software Programming Activity",
+            "stem": "software engineering"
+        },
+        {
+            "gltype": "Hypochondria",
+            "stem": "somatoform disorder",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "sore throat",
+            "head": 2
+        },
+        {
+            "gltype": "Other Measurement",
+            "stem": "sound ranging"
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "south wind",
+            "head": 2
+        },
+        {
+            "gltype": "Adventure Travel Activity",
+            "stem": "space travel",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "spade casino",
+            "head": 2
+        },
+        {
+            "gltype": "Martial Sport Activity",
+            "stem": "sparring match",
+            "head": 2
+        },
+        {
+            "gltype": "Colitis",
+            "stem": "spastic colon",
+            "head": 2
+        },
+        {
+            "gltype": "Monetary Take Activity",
+            "stem": "special assessment",
+            "head": 2
+        },
+        {
+            "gltype": "Decorate Activity",
+            "stem": "special effect",
+            "head": 2
+        },
+        {
+            "gltype": "Disability",
+            "stem": "special needs",
+            "domain": "Medical"
+        },
+        {
+            "gltype": "Entertainment Activity",
+            "stem": "special occasion",
+            "head": 2
+        },
+        {
+            "gltype": "Color Relation",
+            "stem": "spectral color",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Color Relation",
+            "stem": "spectral colour",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Skate Activity",
+            "stem": "speed skating",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "spending cut",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "spending cut",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "spinal anaesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "spinal anesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "split down",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "split down",
+            "head": 2
+        },
+        {
+            "gltype": "Bathe Activity",
+            "stem": "sponge bath",
+            "head": 2
+        },
+        {
+            "gltype": "Abortion Activity",
+            "stem": "spontaneous abortion",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Cause",
+            "stem": "spur of the moment",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Create Performance Activity",
+            "stem": "stage directing"
+        },
+        {
+            "gltype": "Fear Activity",
+            "stem": "stage fright",
+            "head": 2
+        },
+        {
+            "gltype": "Collect Stamp Activity",
+            "stem": "stamp collecting"
+        },
+        {
+            "gltype": "Collect Stamp Activity",
+            "stem": "stamp collection",
+            "head": 2
+        },
+        {
+            "gltype": "Favorable Expression",
+            "stem": "standing ovation",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "start-up cost",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Begin Activity",
+            "stem": "starting point",
+            "head": 2
+        },
+        {
+            "gltype": "State of Nature",
+            "stem": "state of nature",
+            "head": 3
+        },
+        {
+            "gltype": "Bathe Activity",
+            "stem": "steam bath",
+            "head": 2
+        },
+        {
+            "gltype": "Positive Quality Activity of Human",
+            "stem": "steel trap",
+            "head": 2
+        },
+        {
+            "gltype": "Political Resign Activity",
+            "stem": "stepping down",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "from"
+            }
+        },
+        {
+            "gltype": "Cause Increase Size Activity",
+            "stem": "stock split",
+            "head": 2
+        },
+        {
+            "gltype": "Increase Size Activity",
+            "stem": "stock split",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "stomach flu",
+            "head": 2
+        },
+        {
+            "gltype": "Weather Event",
+            "stem": "storm center",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "straight poker",
+            "head": 2
+        },
+        {
+            "gltype": "Accounting Activity",
+            "stem": "straight-line depreciation method",
+            "head": 3,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Manage Activity",
+            "stem": "stress management",
+            "head": 2
+        },
+        {
+            "gltype": "Farming Activity",
+            "stem": "strip cropping"
+        },
+        {
+            "gltype": "Extract Resource",
+            "stem": "strip mining"
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "strip poker",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "strong breeze",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "strong gale",
+            "head": 2
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "stud poker",
+            "head": 2
+        },
+        {
+            "gltype": "Natural Earth Process",
+            "stem": "submarine earthquake",
+            "head": 2
+        },
+        {
+            "gltype": "Owing Activity",
+            "stem": "subordinated debt",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Future Relation",
+            "stem": "subsequent age",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Farming Activity",
+            "stem": "subsistence farming"
+        },
+        {
+            "gltype": "Violate Norm Activity",
+            "stem": "subversive activity",
+            "head": 2
+        },
+        {
+            "gltype": "Curettage",
+            "stem": "suction curettage",
+            "head": 2
+        },
+        {
+            "gltype": "Political Meeting Activity",
+            "stem": "summit meeting",
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "on"
+            }
+        },
+        {
+            "gltype": "Cultural Dance",
+            "stem": "sun dance",
+            "head": 2
+        },
+        {
+            "gltype": "Football Activity",
+            "stem": "super bowl",
+            "domain": "Sports",
+            "features": {
+                "#possEntityName": true
+            }
+        },
+        {
+            "gltype": "Surgical Procedure",
+            "stem": "surgical operation",
+            "head": 2
+        },
+        {
+            "gltype": "Surgical Procedure",
+            "stem": "surgical procedure",
+            "head": 2
+        },
+        {
+            "gltype": "MotherOf Relation",
+            "stem": "surrogate motherhood",
+            "domain": "Health"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "sweating sickness",
+            "head": 2
+        },
+        {
+            "gltype": "Flatter Activity",
+            "stem": "sweet talk",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#goal",
+                "#ppHead1": "to"
+            }
+        },
+        {
+            "gltype": "Appreciate Food Activity",
+            "stem": "sweet tooth"
+        },
+        {
+            "gltype": "Disease",
+            "stem": "sweet-potato ring rot",
+            "head": 3
+        },
+        {
+            "gltype": "Friendly Attitude",
+            "stem": "sweetness and light",
+            "head": 3,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Disease",
+            "stem": "systemic lupus erythematosus",
+            "head": 3
+        },
+        {
+            "gltype": "Remove Activity",
+            "stem": "tabula rasa",
+            "head": 2
+        },
+        {
+            "gltype": "Martial Arts Activity",
+            "stem": "tae kwon do",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Martial Arts Activity",
+            "stem": "tai chi",
+            "head": 2
+        },
+        {
+            "gltype": "Martial Arts Activity",
+            "stem": "tai kwon do",
+            "head": 3
+        },
+        {
+            "gltype": "Party Activity",
+            "stem": "tailgate party",
+            "head": 2
+        },
+        {
+            "gltype": "Invest Activity",
+            "stem": "takeover arbitrage"
+        },
+        {
+            "gltype": "Business Acquire Activity",
+            "stem": "takeover bid",
+            "head": 2
+        },
+        {
+            "gltype": "Capture Activity",
+            "stem": "taking into custody",
+            "head": 3
+        },
+        {
+            "gltype": "Favorable Expression",
+            "stem": "tally ho"
+        },
+        {
+            "gltype": "Goal",
+            "stem": "target segment",
+            "head": 2
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "tax avoidance",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "tax avoidance",
+            "head": 2
+        },
+        {
+            "gltype": "Reduce Tax Activity",
+            "stem": "tax benefit",
+            "head": 2
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "tax bracket",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Reduce Tax Activity",
+            "stem": "tax break",
+            "head": 2
+        },
+        {
+            "gltype": "Reduce Tax Activity",
+            "stem": "tax credit",
+            "head": 2
+        },
+        {
+            "gltype": "Reduce Tax Activity",
+            "stem": "tax deduction",
+            "head": 2
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "tax rate",
+            "head": 2
+        },
+        {
+            "gltype": "Modify Activity",
+            "stem": "tax reform",
+            "head": 2
+        },
+        {
+            "gltype": "Name Activity",
+            "stem": "taxpayer number",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "teaching reading"
+        },
+        {
+            "gltype": "Film Festival",
+            "stem": "telluride film festival",
+            "head": 3,
+            "features": {
+                "#possEntityName": true,
+                "#name": "Telluride Film Festival"
+            }
+        },
+        {
+            "gltype": "Cause Decrease Temperature",
+            "stem": "temperature reduction",
+            "head": 2
+        },
+        {
+            "gltype": "Ownership Relation",
+            "stem": "tenancy by the entirety",
+            "head": 4,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Ownership Relation",
+            "stem": "tenancy in common",
+            "head": 3,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Rent Activity",
+            "stem": "tenant at will",
+            "head": 3
+        },
+        {
+            "gltype": "Rent Activity",
+            "stem": "tenant for life",
+            "head": 3
+        },
+        {
+            "gltype": "Rent Activity",
+            "stem": "tenant on sufferance",
+            "head": 3
+        },
+        {
+            "gltype": "Other Inflammation",
+            "stem": "tennis elbow",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "tennis lesson",
+            "head": 2
+        },
+        {
+            "gltype": "Bowling Activity",
+            "stem": "tenpin bowling"
+        },
+        {
+            "gltype": "Large Amount",
+            "stem": "tens of thousands",
+            "head": 1
+        },
+        {
+            "gltype": "Attack Activity",
+            "stem": "tet offensive",
+            "head": 1
+        },
+        {
+            "gltype": "Disease",
+            "stem": "tetralogy of fallot",
+            "head": 3
+        },
+        {
+            "gltype": "Disease",
+            "stem": "texas fever",
+            "features": {
+                "#possEntityName": true,
+                "#name": "Texas Fever"
+            }
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "the doldrums",
+            "head": 2
+        },
+        {
+            "gltype": "Envy Activity",
+            "stem": "the green-eyed monster",
+            "head": 3
+        },
+        {
+            "gltype": "Curiosity Attitude",
+            "stem": "thirst for knowledge",
+            "head": 3
+        },
+        {
+            "gltype": "Government Acquire Activity",
+            "stem": "threat of condemnation",
+            "head": 3,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Card Game Event",
+            "stem": "three-card monte",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "thrombocytopenic purpura",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "tibia valga",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "tibia vara",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Interrupt Activity",
+            "stem": "time out",
+            "head": 1,
+            "features": {
+                "#name": "timeout"
+            }
+        },
+        {
+            "gltype": "Cause Interrupt Activity",
+            "stem": "time out"
+        },
+        {
+            "gltype": "Participate Activity",
+            "stem": "time sharing"
+        },
+        {
+            "gltype": "Future Relation",
+            "stem": "time to come",
+            "head": 3
+        },
+        {
+            "gltype": "Existence State",
+            "stem": "timeless existence",
+            "head": 2
+        },
+        {
+            "gltype": "Retaliate Activity",
+            "stem": "tit for tat",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Direction",
+            "stem": "to windward",
+            "head": 2
+        },
+        {
+            "gltype": "Child Training Activity",
+            "stem": "toilet training"
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "topical anaesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "topical anesthesia",
+            "head": 2
+        },
+        {
+            "gltype": "Track-and-Field Activity",
+            "stem": "track and field",
+            "head": 3
+        },
+        {
+            "gltype": "History Process",
+            "stem": "track record",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "trade discount",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Business Exchange Activity",
+            "stem": "trade embargo",
+            "head": 2,
+            "roles": {
+                "#ppHead1": "against",
+                "#subjectRole": "#externalArgument",
+                "#ppRole1": "#theme"
+            }
+        },
+        {
+            "gltype": "Enforce Norm Activity",
+            "stem": "trade protection",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Business Exchange Activity",
+            "stem": "trade stoppage",
+            "head": 2,
+            "roles": {
+                "#ppHead1": "against",
+                "#subjectRole": "#externalArgument",
+                "#ppRole1": "#theme"
+            }
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "trade wind",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Change of Price",
+            "stem": "trade-in allowance",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Stock Market Activity",
+            "stem": "trading model",
+            "head": 2
+        },
+        {
+            "gltype": "Train Travel Activity",
+            "stem": "train travel",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "training program",
+            "head": 2
+        },
+        {
+            "gltype": "Owing Activity",
+            "stem": "transferee liability",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Collect Trash Activity",
+            "stem": "trash collection",
+            "head": 2
+        },
+        {
+            "gltype": "Collect Trash Activity",
+            "stem": "trash pickup",
+            "head": 2
+        },
+        {
+            "gltype": "Travel Activity",
+            "stem": "travel package",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#locative",
+                "#ppHead1": "for"
+            }
+        },
+        {
+            "gltype": "Play Game Activity",
+            "stem": "treasure hunt",
+            "head": 2
+        },
+        {
+            "gltype": "Grow Plant Activity",
+            "stem": "tree farming"
+        },
+        {
+            "gltype": "Trial Activity",
+            "stem": "tribunal hearing"
+        },
+        {
+            "gltype": "Farming Activity",
+            "stem": "truck farming"
+        },
+        {
+            "gltype": "Assessment Activity",
+            "stem": "trying on",
+            "head": 2
+        },
+        {
+            "gltype": "School Price",
+            "stem": "tuition fee",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Bathe Activity",
+            "stem": "turkish bath",
+            "head": 2,
+            "features": {
+                "#possEntityName": true
+            }
+        },
+        {
+            "gltype": "Event",
+            "stem": "turn of event",
+            "head": 3
+        },
+        {
+            "gltype": "Temporal Point Relation",
+            "stem": "turning point",
+            "head": 2
+        },
+        {
+            "gltype": "Anaesthesia",
+            "stem": "twilight sleep",
+            "head": 2
+        },
+        {
+            "gltype": "Arrive Activity",
+            "stem": "tying up",
+            "head": 2
+        },
+        {
+            "gltype": "Allergy",
+            "stem": "type i allergic reaction",
+            "head": 4
+        },
+        {
+            "gltype": "Allergy",
+            "stem": "type iv allergic reaction",
+            "head": 4
+        },
+        {
+            "gltype": "Colitis",
+            "stem": "ulcerative colitis",
+            "head": 2
+        },
+        {
+            "gltype": "Reduce Tax Activity",
+            "stem": "unadjusted basis",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Baseball Activity",
+            "stem": "unforced error",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Kinship Relation",
+            "stem": "unilateral descent",
+            "head": 2
+        },
+        {
+            "gltype": "Depression",
+            "stem": "unipolar depression",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "unit cost",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "university extension",
+            "head": 2
+        },
+        {
+            "gltype": "Accuse Activity",
+            "stem": "unspoken accusation",
+            "head": 2
+        },
+        {
+            "gltype": "Respond Activity",
+            "stem": "urim and thummin",
+            "features": {
+                "#possEntityName": true,
+                "#name": "Urim And Thummin"
+            }
+        },
+        {
+            "gltype": "Monetary Transfer Activity",
+            "stem": "us interest",
+            "head": 2
+        },
+        {
+            "gltype": "Characterize Activity",
+            "stem": "user modeling"
+        },
+        {
+            "gltype": "Introduce Activity",
+            "stem": "ushering in",
+            "head": 2
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "using up",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "using up",
+            "head": 2
+        },
+        {
+            "gltype": "Curettage",
+            "stem": "vacuum aspiration",
+            "head": 2
+        },
+        {
+            "gltype": "Cause Improve Activity",
+            "stem": "value added",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "value proposition",
+            "head": 2
+        },
+        {
+            "gltype": "Value Relation",
+            "stem": "value stream",
+            "head": 2
+        },
+        {
+            "gltype": "Bathe Activity",
+            "stem": "vapor bath",
+            "head": 2
+        },
+        {
+            "gltype": "Bathe Activity",
+            "stem": "vapour bath",
+            "head": 2
+        },
+        {
+            "gltype": "Haemophilia",
+            "stem": "vascular hemophilia",
+            "head": 2
+        },
+        {
+            "gltype": "Accuse Activity",
+            "stem": "veiled accusation",
+            "head": 2
+        },
+        {
+            "gltype": "Skin Pathology",
+            "stem": "venereal wart",
+            "head": 2
+        },
+        {
+            "gltype": "Sport Activity",
+            "stem": "verizon byron nelson classic",
+            "domain": "Sports",
+            "features": {
+                "#possEntityName": true
+            }
+        },
+        {
+            "gltype": "Skin Pathology",
+            "stem": "verruca acuminata",
+            "head": 2
+        },
+        {
+            "gltype": "Positive Physical Condition",
+            "stem": "vim and vigor"
+        },
+        {
+            "gltype": "Weather Event",
+            "stem": "violent storm",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Hepatitis",
+            "stem": "viral hepatitis"
+        },
+        {
+            "gltype": "Travel Activity",
+            "stem": "virtual tour",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#locative",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "vision defect",
+            "head": 2
+        },
+        {
+            "gltype": "Positive Quality Activity of Human",
+            "stem": "visual acuity",
+            "head": 2
+        },
+        {
+            "gltype": "Appreciate Activity",
+            "stem": "visual appeal",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "visual defect",
+            "head": 2
+        },
+        {
+            "gltype": "Specific Impairment",
+            "stem": "visual impairment",
+            "head": 2
+        },
+        {
+            "gltype": "Volleyball Activity",
+            "stem": "volley ball",
+            "head": 2
+        },
+        {
+            "gltype": "Negative Influence Activity",
+            "stem": "wage freeze",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Professional Activity",
+            "stem": "walk of life",
+            "head": 3
+        },
+        {
+            "gltype": "Fastness Marker",
+            "stem": "warp speed",
+            "head": 2
+        },
+        {
+            "gltype": "Produce Sound Activity",
+            "stem": "water hammer",
+            "head": 2
+        },
+        {
+            "gltype": "Water Sport Activity",
+            "stem": "water polo",
+            "head": 2
+        },
+        {
+            "gltype": "Water Ski Activity",
+            "stem": "water skiing"
+        },
+        {
+            "gltype": "Water Sport Activity",
+            "stem": "water sport",
+            "head": 2
+        },
+        {
+            "gltype": "Weather Event",
+            "stem": "weather condition",
+            "head": 2
+        },
+        {
+            "gltype": "Wind Direction",
+            "stem": "weather side",
+            "head": 2
+        },
+        {
+            "gltype": "Cost Relation",
+            "stem": "weighted average cost of capital",
+            "head": 5,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "west wind",
+            "head": 2
+        },
+        {
+            "gltype": "Business Activity",
+            "stem": "wheeling and dealing",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Wind Event",
+            "stem": "whole gale",
+            "head": 2
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "whole-word method",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "whooping cough",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Assistance Activity",
+            "stem": "willful neglect",
+            "head": 2,
+            "roles": {
+                "#ppHead1": "in",
+                "#subjectRole": "#externalArgument",
+                "#ppRole1": "#theme"
+            }
+        },
+        {
+            "gltype": "Disease",
+            "stem": "wilt disease",
+            "head": 2
+        },
+        {
+            "gltype": "Windsurf Activity",
+            "stem": "wind surfing"
+        },
+        {
+            "gltype": "Wind Direction",
+            "stem": "windward side",
+            "head": 2
+        },
+        {
+            "gltype": "Murder Activity",
+            "stem": "wing shooting"
+        },
+        {
+            "gltype": "Attention State",
+            "stem": "with an eye to",
+            "head": 3
+        },
+        {
+            "gltype": "Privative Possession State",
+            "stem": "wolf at the door",
+            "head": 4
+        },
+        {
+            "gltype": "Word Game",
+            "stem": "word game",
+            "head": 2
+        },
+        {
+            "gltype": "Advice Activity",
+            "stem": "word of advice",
+            "head": 3,
+            "roles": {
+                "#ppRole1": "#goal",
+                "#ppHead1": "to"
+            }
+        },
+        {
+            "gltype": "Playful Activity",
+            "stem": "word play",
+            "head": 2
+        },
+        {
+            "gltype": "Professional Activity",
+            "stem": "work condition",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Protest Activity",
+            "stem": "work stoppage",
+            "head": 2
+        },
+        {
+            "gltype": "Professional Activity",
+            "stem": "work style",
+            "head": 2,
+            "roles": {
+                "#ppRole1": "#externalArgument",
+                "#ppHead1": "of"
+            }
+        },
+        {
+            "gltype": "Educational Activity",
+            "stem": "work-study program",
+            "head": 2
+        },
+        {
+            "gltype": "Baseball Activity",
+            "stem": "world series",
+            "features": {
+                "#possEntityName": true,
+                "#name": "World Series"
+            }
+        },
+        {
+            "gltype": "Battle Activity",
+            "stem": "world war",
+            "head": 2
+        },
+        {
+            "gltype": "Sport Activity",
+            "stem": "wrestling match",
+            "head": 2
+        },
+        {
+            "gltype": "Battle Activity",
+            "stem": "ww ii",
+            "features": {
+                "#possEntityName": true,
+                "#name": "World War II"
+            }
+        },
+        {
+            "gltype": "Female Genital Organ Infection",
+            "stem": "yeast infection",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "yellow spot",
+            "head": 2
+        },
+        {
+            "gltype": "Disease",
+            "stem": "zinc deficiency",
+            "head": 2
+        }
+    ]
+}

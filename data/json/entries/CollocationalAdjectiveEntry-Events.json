@@ -1,0 +1,1138 @@
+{
+    "entries": [
+        {
+            "gltype": "Sing Activity",
+            "stem": "a cappella",
+            "head": 2
+        },
+        {
+            "gltype": "Expensive Cost Relation",
+            "stem": "above price",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Recurrent Temporal Relation",
+            "stem": "around the clock",
+            "head": 3
+        },
+        {
+            "gltype": "Cutting Edge",
+            "stem": "avant garde",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Bake Activity",
+            "stem": "baked hawaii"
+        },
+        {
+            "gltype": "Locative Relation",
+            "stem": "based in",
+            "head": 1
+        },
+        {
+            "gltype": "Privative Communication Process",
+            "stem": "behind the scenes",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Expensive Cost Relation",
+            "stem": "beyond price",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "High Intensifier",
+            "stem": "big time",
+            "head": 2
+        },
+        {
+            "gltype": "Color Relation",
+            "stem": "black and white",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Drunk State",
+            "stem": "blind drunk",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Recent Relation",
+            "stem": "brand new",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "brick red",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "burnt sienna",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "burnt umber",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Relinquish Activity",
+            "stem": "cast off",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Fill Activity",
+            "stem": "chocked full",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#goal"
+            }
+        },
+        {
+            "gltype": "Ownership Relation",
+            "stem": "closely held",
+            "head": 2
+        },
+        {
+            "gltype": "Inform Activity",
+            "stem": "code intensive",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Constitutive Relation",
+            "stem": "composed of"
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "copper color",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Small Relation",
+            "stem": "de minimis",
+            "domain": "Catalog",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Give Activity",
+            "stem": "dealt out",
+            "head": 1,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Support Relation",
+            "stem": "dedicated to",
+            "head": 1
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "deep brown",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Privative Possession State",
+            "stem": "deprived of",
+            "head": 2
+        },
+        {
+            "gltype": "Privative Possession State",
+            "stem": "devoid of",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Support Relation",
+            "stem": "devoted to",
+            "head": 1
+        },
+        {
+            "gltype": "Disability",
+            "stem": "differently abled",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Cheap Price",
+            "stem": "dirt cheap",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Cheap Price",
+            "stem": "dog cheap",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Wear Activity",
+            "stem": "dolled up",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Negative Physical Condition",
+            "stem": "done up",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Accounting Activity",
+            "stem": "double entry",
+            "head": 1
+        },
+        {
+            "gltype": "Disable Motion Activity",
+            "stem": "doubled up",
+            "head": 1,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Wear Activity",
+            "stem": "dressed to kill",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Wear Activity",
+            "stem": "dressed to the nines",
+            "head": 4,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Easy State",
+            "stem": "easy going",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Easy State",
+            "stem": "easy to make",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Easy State",
+            "stem": "easy to understand",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Large Relation",
+            "stem": "economy size",
+            "head": 1
+        },
+        {
+            "gltype": "Possession State",
+            "stem": "endowed with",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Inequality State",
+            "stem": "ex parte",
+            "domain": "Catalog",
+            "features": {
+                "#comment": "\"from one side\""
+            }
+        },
+        {
+            "gltype": "Posteriority Relation",
+            "stem": "ex post facto",
+            "domain": "Catalog",
+            "features": {
+                "#comment": "\"in the light of subsequent events\""
+            }
+        },
+        {
+            "gltype": "Privative Possession State",
+            "stem": "exempt from",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Scarcity State",
+            "stem": "few and far between",
+            "head": 1
+        },
+        {
+            "gltype": "Sell Product Activity",
+            "stem": "for sale",
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Future Relation",
+            "stem": "forward-looking",
+            "head": 1
+        },
+        {
+            "gltype": "No Cost Relation",
+            "stem": "free of cost",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "No Cost Relation",
+            "stem": "free of expense",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Daring Attitude",
+            "stem": "free-wheeling",
+            "head": 1
+        },
+        {
+            "gltype": "Know Activity",
+            "stem": "fully fledged",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Cause Improve Health Activity",
+            "stem": "good for you",
+            "head": 1,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "grayish brown",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "greyish brown",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Cutting Edge",
+            "stem": "ground breaking",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Habits",
+            "stem": "habit forming"
+        },
+        {
+            "gltype": "Create Activity",
+            "stem": "hand rolled",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Healthy",
+            "stem": "health conscious",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Appreciate Activity",
+            "stem": "high level",
+            "head": 1
+        },
+        {
+            "gltype": "Expensive Cost Relation",
+            "stem": "high priced",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Agree Activity",
+            "stem": "in accord",
+            "head": 1,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "with"
+            }
+        },
+        {
+            "gltype": "Agree Activity",
+            "stem": "in accordance",
+            "head": 1,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "with"
+            }
+        },
+        {
+            "gltype": "Relational Process",
+            "stem": "in action",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Agree Activity",
+            "stem": "in agreement",
+            "head": 1,
+            "roles": {
+                "#ppRole1": "#theme",
+                "#ppHead1": "with"
+            }
+        },
+        {
+            "gltype": "Owing Activity",
+            "stem": "in arrear",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Owing Activity",
+            "stem": "in debt",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Desire Activity",
+            "stem": "in demand",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Appreciate Activity",
+            "stem": "in fashion"
+        },
+        {
+            "gltype": "Access Activity",
+            "stem": "in hand",
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Duration Marker",
+            "stem": "in progress",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Predict Activity",
+            "stem": "in prosepct",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Predict Activity",
+            "stem": "in the horizon",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Know Activity",
+            "stem": "in the loop"
+        },
+        {
+            "gltype": "Business Exchange Activity",
+            "stem": "in the market",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Create in Laboratory Activity",
+            "stem": "in vitro",
+            "domain": "Medical"
+        },
+        {
+            "gltype": "Write Activity",
+            "stem": "in writing",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "indian red",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Living Entity Existence",
+            "stem": "inter vivos",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Possession State",
+            "stem": "laden with",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Cheap Price",
+            "stem": "last minute",
+            "head": 2
+        },
+        {
+            "gltype": "Access Activity",
+            "stem": "last-in , first-out",
+            "domain": "Catalog",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Cutting Edge",
+            "stem": "late breaking",
+            "head": 1,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "light brown",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Privative Possession State",
+            "stem": "low income",
+            "head": 1
+        },
+        {
+            "gltype": "Cheap Price",
+            "stem": "low priced",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Appreciate Food Activity",
+            "stem": "mouth watering",
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Young Relation",
+            "stem": "new born",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Introduce Activity",
+            "stem": "new found",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Close Relation",
+            "stem": "non-arm''''s length",
+            "domain": "Catalog",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            },
+            "features": {
+                "#comment": "used to describe in-house/company/family transactions/relationships/etc."
+            }
+        },
+        {
+            "gltype": "Close Relation",
+            "stem": "nonarm''''s length",
+            "domain": "Catalog",
+            "features": {
+                "#comment": "used to describe in-house/company/family transactions/relationships/etc."
+            }
+        },
+        {
+            "gltype": "Appreciate Activity",
+            "stem": "not bad",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Privative Relational Existence",
+            "stem": "off the beaten track",
+            "head": 4,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "olive brown",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Equality State",
+            "stem": "on a par",
+            "domain": "Business",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Cheap Price",
+            "stem": "on a shoe string",
+            "head": 2
+        },
+        {
+            "gltype": "Available",
+            "stem": "on hand",
+            "domain": "Business",
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Privative Membership Relation",
+            "stem": "on her own",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Privative Membership Relation",
+            "stem": "on his own",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Privative Membership Relation",
+            "stem": "on one''s own",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Future Relation",
+            "stem": "on tap",
+            "domain": "Sports",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            },
+            "features": {
+                "#comment": "as in \"Warmer weather is on tap for next week.\""
+            }
+        },
+        {
+            "gltype": "Threaten Activity",
+            "stem": "on the hook",
+            "head": 3
+        },
+        {
+            "gltype": "Escape Activity",
+            "stem": "on the lam",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Escape Activity",
+            "stem": "on the loose",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Sell Product Activity",
+            "stem": "on the market",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Decrease Size Activity",
+            "stem": "on the wane",
+            "head": 1
+        },
+        {
+            "gltype": "Cause Decrease Size Activity",
+            "stem": "on the wane",
+            "head": 1
+        },
+        {
+            "gltype": "Privative Membership Relation",
+            "stem": "on their own",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Travel With Specific Vehicle",
+            "stem": "on wheels",
+            "head": 1
+        },
+        {
+            "gltype": "Privative Membership Relation",
+            "stem": "on your own",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Dislike Activity",
+            "stem": "out of fashion",
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Privative Manage Activity",
+            "stem": "out of gear",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Privative Manage Activity",
+            "stem": "out of gear",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Privative Manage Activity",
+            "stem": "out of order",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Privative Manage Activity",
+            "stem": "out of order",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Privative Manage Activity",
+            "stem": "out of place",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Privative Manage Activity",
+            "stem": "out of place",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Privative Communication Process",
+            "stem": "out of sight",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Sell Product Activity",
+            "stem": "over the counter",
+            "head": 3
+        },
+        {
+            "gltype": "Underpay Activity",
+            "stem": "penny wise",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Angry State",
+            "stem": "pissed off",
+            "head": 1
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "raw sienna",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Access Activity",
+            "stem": "ready to hand",
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "reddish brown",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Monetary Take Activity",
+            "stem": "risk adjusted",
+            "head": 2,
+            "domain": "Taxes"
+        },
+        {
+            "gltype": "Recurrent Temporal Relation",
+            "stem": "round the clock",
+            "head": 3
+        },
+        {
+            "gltype": "Privative Possession State",
+            "stem": "shorn of",
+            "head": 2
+        },
+        {
+            "gltype": "Small Relation",
+            "stem": "small scale",
+            "domain": "Language"
+        },
+        {
+            "gltype": "Privative Available",
+            "stem": "sold out",
+            "head": 1,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Wear Activity",
+            "stem": "spiffed up",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Wear Activity",
+            "stem": "spruced up",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Cause Begin Activity",
+            "stem": "start-up",
+            "head": 1
+        },
+        {
+            "gltype": "Update Activity",
+            "stem": "state of the art",
+            "head": 1,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Negative Physical Condition",
+            "stem": "stressed out",
+            "domain": "Medical"
+        },
+        {
+            "gltype": "Believe Activity",
+            "stem": "taken for granted",
+            "head": 1,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Famous Know Activity",
+            "stem": "talked about",
+            "head": 1,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Difficult State",
+            "stem": "tangled up",
+            "domain": "Business",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Privative Possession State",
+            "stem": "unblest with",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Privative Assistance Activity",
+            "stem": "uncared for",
+            "head": 1,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Sell Product Activity",
+            "stem": "under the hammer",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Privative Possession State",
+            "stem": "unpossessed of",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Recent Relation",
+            "stem": "up to date",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Habits",
+            "stem": "used to",
+            "head": 1
+        },
+        {
+            "gltype": "Cause Privative Possession",
+            "stem": "used up",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#theme"
+            }
+        },
+        {
+            "gltype": "Easy State",
+            "stem": "user sensitive",
+            "head": 1
+        },
+        {
+            "gltype": "Easy State",
+            "stem": "user-adapted",
+            "head": 1
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "vandyke brown",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "venetian red",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Wealth State",
+            "stem": "well off",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Wealth State",
+            "stem": "well to do",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Cheap Price",
+            "stem": "well worth the money",
+            "head": 4,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Cheap Price",
+            "stem": "without charge",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Conformity Relation",
+            "stem": "word-for-word",
+            "head": 1
+        },
+        {
+            "gltype": "Appreciate Activity",
+            "stem": "world class",
+            "domain": "Business",
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Negative Physical Condition",
+            "stem": "worn out",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Wealth State",
+            "stem": "worth much",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Cheap Price",
+            "stem": "worth the money",
+            "head": 3,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Periodicity",
+            "stem": "year round"
+        },
+        {
+            "gltype": "Brown Relation",
+            "stem": "yellowish brown",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        }
+    ]
+}

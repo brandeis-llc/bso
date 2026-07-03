@@ -1,0 +1,64 @@
+{
+    "entries": [
+        {
+            "gltype": "Association",
+            "stem": "ass"
+        },
+        {
+            "gltype": "Association",
+            "stem": "assoc"
+        },
+        {
+            "gltype": "Company",
+            "stem": "co"
+        },
+        {
+            "gltype": "Company",
+            "stem": "co"
+        },
+        {
+            "gltype": "Company",
+            "stem": "corp"
+        },
+        {
+            "gltype": "Company",
+            "stem": "corp"
+        },
+        {
+            "gltype": "Human",
+            "stem": "dr"
+        },
+        {
+            "gltype": "Company",
+            "stem": "gmbh"
+        },
+        {
+            "gltype": "Company",
+            "stem": "inc"
+        },
+        {
+            "gltype": "Company",
+            "stem": "inc"
+        },
+        {
+            "gltype": "Company",
+            "stem": "ld"
+        },
+        {
+            "gltype": "Company",
+            "stem": "ld"
+        },
+        {
+            "gltype": "Company",
+            "stem": "ltd"
+        },
+        {
+            "gltype": "Company",
+            "stem": "ltd"
+        },
+        {
+            "gltype": "Association",
+            "stem": "soc"
+        }
+    ]
+}

@@ -1,0 +1,47 @@
+{
+    "entries": [
+        {
+            "gltype": "Number",
+            "stem": "both"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "either"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "that",
+            "features": {
+                "#definite": true
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "the",
+            "features": {
+                "#definite": true
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "these",
+            "features": {
+                "#definite": true
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "this",
+            "features": {
+                "#definite": true
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "those",
+            "features": {
+                "#definite": true
+            }
+        }
+    ]
+}

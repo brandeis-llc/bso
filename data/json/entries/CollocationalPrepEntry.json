@@ -1,0 +1,135 @@
+{
+    "entries": [
+        {
+            "gltype": "TopType",
+            "stem": "as in",
+            "domain": "Business"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "aside from"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "author by",
+            "features": {
+                "#partitive": false
+            },
+            "preposition_mappings": [
+                [
+                    "Representational Artifact",
+                    "#indirectAgentive",
+                    "Legal Entity"
+                ],
+                [
+                    "Entity",
+                    "#indirectAgentive",
+                    "TopType"
+                ]
+            ]
+        },
+        {
+            "gltype": "TopType",
+            "stem": "away from"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "due to"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "in addition to"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "in conjunction with",
+            "domain": "Language",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "in favor of",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "in lieu of",
+            "domain": "Catalog"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "in line with",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "in relation to",
+            "domain": "Science",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "in spite of",
+            "domain": "Kids",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "in terms of",
+            "domain": "Language",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "such as",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "the extent to which",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "to what extent",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "with reference to",
+            "domain": "Language",
+            "features": {
+                "#partitive": false
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "with regard to"
+        },
+        {
+            "gltype": "Concern Relation",
+            "stem": "with respect to",
+            "features": {
+                "#partitive": false
+            }
+        }
+    ]
+}

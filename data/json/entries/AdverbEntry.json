@@ -1,0 +1,423 @@
+{
+    "entries": [
+        {
+            "gltype": "TopType",
+            "stem": "about",
+            "value": "#Approximate",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "above",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "almost",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "alone"
+        },
+        {
+            "gltype": "Info Organization",
+            "stem": "alphabetically"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "always",
+            "domain": "Kids"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "approximately",
+            "value": "#Approximate",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "around",
+            "value": "#Approximate",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "aside"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "away"
+        },
+        {
+            "gltype": "Configurational State",
+            "stem": "backwards"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "barely",
+            "value": "#Approximate",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "below",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "beyond",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "cost-effectively"
+        },
+        {
+            "gltype": "Judge Activity",
+            "stem": "critically",
+            "domain": "Kids"
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "currently"
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "deeply",
+            "features": {
+                "#adverbType": "#AdjectiveModifier"
+            }
+        },
+        {
+            "gltype": "Digital",
+            "stem": "digitally"
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "easily",
+            "value": "#GreaterThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "effectively"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "efficiently"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "either"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "exactly",
+            "value": "#Exact",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "fascinatingly"
+        },
+        {
+            "gltype": "Duration Marker",
+            "stem": "forever",
+            "domain": "Medical"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "fully",
+            "value": "#Exact",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "hardly",
+            "value": "#Approximate",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "here"
+        },
+        {
+            "gltype": "Amuse Activity",
+            "stem": "hilariously",
+            "domain": "Kids"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "how",
+            "features": {
+                "#adverbType": "#Manner"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "hows",
+            "features": {
+                "#adverbType": "#Manner"
+            }
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "in-full"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "inextricably"
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "instantly"
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "internationally"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "just",
+            "value": "#Exact",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "Recent Relation",
+            "stem": "lately"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "later"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "least",
+            "features": {
+                "#adverbType": "#AdjectiveModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "less",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#AdjectiveModifier"
+            }
+        },
+        {
+            "gltype": "Long Space-Time Relation",
+            "stem": "long",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "maybe",
+            "value": "#Approximate",
+            "domain": "Kids",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "more",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#AdjectiveModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "most",
+            "features": {
+                "#adverbType": "#AdjectiveModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "near",
+            "value": "#Approximate",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "nearly",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "Privative",
+            "stem": "non",
+            "domain": "Science"
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "on-the-fly"
+        },
+        {
+            "gltype": "Online Information",
+            "stem": "online"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "originally"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "over",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "precisely",
+            "value": "#Exact",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "rather",
+            "value": "#Approximate",
+            "features": {
+                "#adverbType": "#AdjectiveModifier"
+            }
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "really",
+            "features": {
+                "#adverbType": "#AdjectiveModifier"
+            }
+        },
+        {
+            "gltype": "Recent Relation",
+            "stem": "recently"
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "region-by-region"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "roughly",
+            "value": "#Approximate",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "scarcely",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "scrupulously"
+        },
+        {
+            "gltype": "Temporal Overlap Relation",
+            "stem": "still"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "then",
+            "domain": "Kids"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "there"
+        },
+        {
+            "gltype": "Join Activity",
+            "stem": "together",
+            "domain": "Kids"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "too",
+            "features": {
+                "#adverbType": "#AdjectiveModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "under",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "very",
+            "features": {
+                "#adverbType": "#AdjectiveModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "when"
+        },
+        {
+            "gltype": "Functional Location",
+            "stem": "where",
+            "features": {
+                "#adverbType": "#Locative"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "why",
+            "features": {
+                "#adverbType": "#Reason"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "yet"
+        }
+    ]
+}

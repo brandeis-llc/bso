@@ -1,0 +1,20 @@
+{
+    "entries": [
+        {
+            "gltype": "Entity",
+            "stem": "each other",
+            "tag": "#PRP",
+            "features": {
+                "#reflexive": true
+            }
+        },
+        {
+            "gltype": "Entity",
+            "stem": "one another",
+            "tag": "#PRP",
+            "features": {
+                "#reflexive": true
+            }
+        }
+    ]
+}

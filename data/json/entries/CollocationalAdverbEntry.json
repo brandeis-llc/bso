@@ -1,0 +1,685 @@
+{
+    "entries": [
+        {
+            "gltype": "TopType",
+            "stem": "after all",
+            "tag": "#RB",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "and under",
+            "tag": "#RBR",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#PostNominalNumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "and up",
+            "tag": "#RBR",
+            "value": "#GreaterThanOrEqual",
+            "features": {
+                "#adverbType": "#PostNominalNumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "as many as",
+            "tag": "#RB",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "as much as",
+            "tag": "#RB",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "as well as",
+            "tag": "#RB",
+            "domain": "Medical"
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "at a glance",
+            "tag": "#RB"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "at all",
+            "tag": "#RB",
+            "features": {
+                "#adverbType": "#AdjectiveModifier"
+            }
+        },
+        {
+            "gltype": "Baseball Activity",
+            "stem": "at bat",
+            "tag": "#RB",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "at heart",
+            "tag": "#RB"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "at last",
+            "tag": "#RB",
+            "domain": "Medical"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "at least",
+            "tag": "#RB",
+            "value": "#GreaterThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "at most",
+            "tag": "#RB",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "at the heart",
+            "tag": "#RB"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "at the most",
+            "tag": "#RB",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "at your own pace",
+            "tag": "#RB"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "far less than",
+            "tag": "#RB",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "far more than",
+            "tag": "#RB",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "from scratch",
+            "tag": "#RB"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "give or take",
+            "tag": "#RB",
+            "value": "#Approximately",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "greater than",
+            "tag": "#RBR",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "Recurrent Temporal Relation",
+            "stem": "in a row",
+            "tag": "#RB",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "in addition",
+            "tag": "#RB"
+        },
+        {
+            "gltype": "Precedence Relation",
+            "stem": "in advance",
+            "tag": "#RB",
+            "domain": "Catalog"
+        },
+        {
+            "gltype": "Lead Activity",
+            "stem": "in command",
+            "tag": "#RB",
+            "domain": "Sports"
+        },
+        {
+            "gltype": "Conformity Relation",
+            "stem": "in practice",
+            "tag": "#RB",
+            "domain": "Business"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "in the ballpark of",
+            "tag": "#RB",
+            "value": "#Approximately",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "in the neighborhood of",
+            "tag": "#RB",
+            "value": "#Approximately",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "in the vicinity of",
+            "tag": "#RB",
+            "value": "#Approximately",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "just about",
+            "tag": "#RB",
+            "value": "#Approximately",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "just around",
+            "tag": "#RB",
+            "value": "#Approximately",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "less than",
+            "tag": "#RBR",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "more or less",
+            "tag": "#RB",
+            "value": "#Approximately",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "more than",
+            "tag": "#RBR",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "nearly as much as",
+            "tag": "#RB",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "no greater than",
+            "tag": "#RB",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "no less than",
+            "tag": "#RB",
+            "value": "#GreaterThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "no more than",
+            "tag": "#RB",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not above",
+            "tag": "#RB",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not as much as",
+            "tag": "#RB",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not below",
+            "tag": "#RB",
+            "value": "#GreaterThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not beyond",
+            "tag": "#RB",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not exactly",
+            "tag": "#RB",
+            "value": "#Approximately",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not fully",
+            "tag": "#RB",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not greater than",
+            "tag": "#RB",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not less than",
+            "tag": "#RB",
+            "value": "#GreaterThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not more than",
+            "tag": "#RB",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not nearly as much as",
+            "tag": "#RB",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not nearly so much as",
+            "tag": "#RB",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not only",
+            "tag": "#RB"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not over",
+            "tag": "#RB",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not precisely",
+            "tag": "#RB",
+            "value": "#Approximately",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not quite",
+            "tag": "#RB",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not so much as",
+            "tag": "#RB",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "not under",
+            "tag": "#RB",
+            "value": "#GreaterThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "nowhere near as much as",
+            "tag": "#RB",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "nowhere near",
+            "tag": "#RB",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "or less",
+            "tag": "#RBR",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#PostNominalNumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "or more",
+            "tag": "#RBR",
+            "value": "#GreaterThanOrEqual",
+            "features": {
+                "#adverbType": "#PostNominalNumberModifier"
+            }
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "out of the blue",
+            "tag": "#RB"
+        },
+        {
+            "gltype": "Privative",
+            "stem": "rather than",
+            "tag": "#RB",
+            "domain": "Medical"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "somewhere around",
+            "tag": "#RB",
+            "value": "#Approximately",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "somewhere in the ballpark of",
+            "tag": "#RB",
+            "value": "#Approximately",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "somewhere in the neighborhood of",
+            "tag": "#RB",
+            "value": "#Approximately",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "somewhere in the vicinity of",
+            "tag": "#RB",
+            "value": "#Approximately",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "Time",
+            "stem": "to date",
+            "tag": "#RB",
+            "domain": "Health"
+        },
+        {
+            "gltype": "TopType",
+            "stem": "up to",
+            "tag": "#RB",
+            "value": "#LessThanOrEqual",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "way above",
+            "tag": "#RB",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "way below",
+            "tag": "#RB",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "way beyond",
+            "tag": "#RB",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "way less than",
+            "tag": "#RB",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "way more than",
+            "tag": "#RB",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "way over",
+            "tag": "#RB",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "way under",
+            "tag": "#RB",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "well above",
+            "tag": "#RB",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "well below",
+            "tag": "#RB",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "well beyond",
+            "tag": "#RB",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "well more than",
+            "tag": "#RB",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "well over",
+            "tag": "#RB",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "well past",
+            "tag": "#RB",
+            "value": "#GreaterThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "TopType",
+            "stem": "well under",
+            "tag": "#RB",
+            "value": "#LessThan",
+            "features": {
+                "#adverbType": "#NumberModifier"
+            }
+        },
+        {
+            "gltype": "Hardcover",
+            "stem": "with a hard cover",
+            "tag": "#RB"
+        },
+        {
+            "gltype": "Paperback",
+            "stem": "with a soft cover",
+            "tag": "#RB"
+        },
+        {
+            "gltype": "Interesting Adverb Type",
+            "stem": "with ease",
+            "tag": "#RB"
+        }
+    ]
+}

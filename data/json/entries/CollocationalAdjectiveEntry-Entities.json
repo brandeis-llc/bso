@@ -1,0 +1,556 @@
+{
+    "entries": [
+        {
+            "gltype": "Firearm",
+            "stem": "38 caliber"
+        },
+        {
+            "gltype": "African-American Nationality",
+            "stem": "african american",
+            "head": 2
+        },
+        {
+            "gltype": "Native American Nationality",
+            "stem": "american indian",
+            "head": 2,
+            "roles": {
+                "#subjectRole": "#externalArgument"
+            }
+        },
+        {
+            "gltype": "Social Value",
+            "stem": "anti-death penalty"
+        },
+        {
+            "gltype": "Bestseller",
+            "stem": "best selling",
+            "features": {
+                "#bindConstitutive": true
+            }
+        },
+        {
+            "gltype": "British Columbia",
+            "stem": "british columbian",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Cape Verde",
+            "stem": "cape verdean",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Central America",
+            "stem": "central american",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Costa Rica",
+            "stem": "costa rican",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Historic Period",
+            "stem": "early american",
+            "head": 2
+        },
+        {
+            "gltype": "Eastern",
+            "stem": "eastern european",
+            "domain": "Business",
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Other Christian",
+            "stem": "eastern orthodox",
+            "head": 2
+        },
+        {
+            "gltype": "Far East",
+            "stem": "far eastern",
+            "head": 2
+        },
+        {
+            "gltype": "Hardcover",
+            "stem": "hard back"
+        },
+        {
+            "gltype": "Hardcover",
+            "stem": "hard bound"
+        },
+        {
+            "gltype": "Hardcover",
+            "stem": "hard copy"
+        },
+        {
+            "gltype": "Hardcover",
+            "stem": "hard cover"
+        },
+        {
+            "gltype": "Technology Domain",
+            "stem": "high technology",
+            "head": 2
+        },
+        {
+            "gltype": "How-to Book",
+            "stem": "how to",
+            "features": {
+                "#bindConstitutive": true
+            }
+        },
+        {
+            "gltype": "LargePrint",
+            "stem": "large print",
+            "head": 2
+        },
+        {
+            "gltype": "LargePrint",
+            "stem": "large type",
+            "head": 2
+        },
+        {
+            "gltype": "South America",
+            "stem": "latin american",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Low-cholesterol Diet",
+            "stem": "low in cholesterol",
+            "head": 1
+        },
+        {
+            "gltype": "Low-fat Diet",
+            "stem": "low in fat",
+            "head": 1
+        },
+        {
+            "gltype": "Low Sodium Diet",
+            "stem": "low sodium"
+        },
+        {
+            "gltype": "Sugar-free Diet",
+            "stem": "low sugar",
+            "head": 2
+        },
+        {
+            "gltype": "Letters and Characters",
+            "stem": "lower case",
+            "domain": "Language"
+        },
+        {
+            "gltype": "Individual Taxpayer",
+            "stem": "married filing jointly",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Individual Taxpayer",
+            "stem": "married filing separately",
+            "domain": "Business"
+        },
+        {
+            "gltype": "Middle East",
+            "stem": "middle eastern",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Ebook",
+            "stem": "ms reader",
+            "head": 1
+        },
+        {
+            "gltype": "Music Genre",
+            "stem": "music related",
+            "head": 2
+        },
+        {
+            "gltype": "Native American Nationality",
+            "stem": "native american",
+            "head": 2
+        },
+        {
+            "gltype": "New Brunswick",
+            "stem": "new brunswick",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "New Hampshire",
+            "stem": "new hampshire",
+            "head": 2
+        },
+        {
+            "gltype": "New Jersey",
+            "stem": "new jersey",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "New Mexico",
+            "stem": "new mexican",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "New York",
+            "stem": "new york",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "New Zealand",
+            "stem": "new zealand",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Australian Nationality",
+            "stem": "new zealander",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Century",
+            "stem": "nineteenth century"
+        },
+        {
+            "gltype": "Nonprofit",
+            "stem": "non profit",
+            "head": 1
+        },
+        {
+            "gltype": "North America",
+            "stem": "north american",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "North Carolina",
+            "stem": "north carolina",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "North Dakota",
+            "stem": "north dakota",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "North Korea",
+            "stem": "north korean",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Northwest Territories",
+            "stem": "northwest territories",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Nova Scotia",
+            "stem": "nova scotian",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Paperback",
+            "stem": "paper back"
+        },
+        {
+            "gltype": "Paperback",
+            "stem": "paper text"
+        },
+        {
+            "gltype": "Pop-up Book",
+            "stem": "pop up"
+        },
+        {
+            "gltype": "Historic Period",
+            "stem": "pre-17th century",
+            "head": 1
+        },
+        {
+            "gltype": "Prince Edward Island",
+            "stem": "prince edward island",
+            "head": 3,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Puerto Rico",
+            "stem": "puerto rican",
+            "head": 2
+        },
+        {
+            "gltype": "Rock Music",
+            "stem": "punk rock",
+            "head": 2
+        },
+        {
+            "gltype": "Judaism",
+            "stem": "reform jewish",
+            "head": 1
+        },
+        {
+            "gltype": "Rhode Island",
+            "stem": "rhode island",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Rock Music",
+            "stem": "rock ''n roll",
+            "head": 3
+        },
+        {
+            "gltype": "North America Mountain",
+            "stem": "rocky mountain",
+            "head": 2,
+            "features": {
+                "#bindLocative": true,
+                "#name": "rocky mountain"
+            }
+        },
+        {
+            "gltype": "Mystery",
+            "stem": "rural gothic",
+            "head": 2
+        },
+        {
+            "gltype": "Science Fiction Genre",
+            "stem": "science fiction",
+            "head": 2
+        },
+        {
+            "gltype": "Sierra Leone",
+            "stem": "sierra leonean",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "North America Mountain",
+            "stem": "sierra nevadan",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Paperback",
+            "stem": "soft cover"
+        },
+        {
+            "gltype": "Constitutive Material",
+            "stem": "solid state",
+            "domain": "Science"
+        },
+        {
+            "gltype": "South Africa",
+            "stem": "south african",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "South America",
+            "stem": "south american",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "South Carolina",
+            "stem": "south carolina",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "South Dakota",
+            "stem": "south dakota",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "South Korea",
+            "stem": "south korean",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Sri Lanka",
+            "stem": "sri lankan",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "St. Lucia",
+            "stem": "st lucian",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Manufacturer",
+            "stem": "third party",
+            "head": 1
+        },
+        {
+            "gltype": "Time",
+            "stem": "to date"
+        },
+        {
+            "gltype": "Letters and Characters",
+            "stem": "upper case",
+            "domain": "Language"
+        },
+        {
+            "gltype": "Virgin Islands",
+            "stem": "virgin island",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "West Virginia",
+            "stem": "west virginia",
+            "head": 2,
+            "features": {
+                "#bindLocative": true
+            }
+        },
+        {
+            "gltype": "Alcohol-free Diet",
+            "stem": "without alcohol"
+        },
+        {
+            "gltype": "Caffeine-free Diet",
+            "stem": "without caffeine"
+        },
+        {
+            "gltype": "Low-carbohydrate Diet",
+            "stem": "without carbohydrates"
+        },
+        {
+            "gltype": "Wheat-free Diet",
+            "stem": "without cereal"
+        },
+        {
+            "gltype": "Cholesterol-free",
+            "stem": "without cholesterol"
+        },
+        {
+            "gltype": "Caffeine-free Diet",
+            "stem": "without coffee"
+        },
+        {
+            "gltype": "Egg-free Diet",
+            "stem": "without eggs"
+        },
+        {
+            "gltype": "Fat-free Diet",
+            "stem": "without fat"
+        },
+        {
+            "gltype": "Glutin-free Diet",
+            "stem": "without glutin"
+        },
+        {
+            "gltype": "Lactose-free",
+            "stem": "without lactose"
+        },
+        {
+            "gltype": "Vegetarian Domain",
+            "stem": "without meat"
+        },
+        {
+            "gltype": "Milk-free Diet",
+            "stem": "without milk"
+        },
+        {
+            "gltype": "Salt-free Diet",
+            "stem": "without salt"
+        },
+        {
+            "gltype": "Sugar-free Diet",
+            "stem": "without sugar"
+        },
+        {
+            "gltype": "Tyramine-free Diet",
+            "stem": "without tyramine"
+        },
+        {
+            "gltype": "Wheat-free Diet",
+            "stem": "without wheat"
+        },
+        {
+            "gltype": "Yeast-free Diet",
+            "stem": "without yeast"
+        },
+        {
+            "gltype": "Social Class",
+            "stem": "working class",
+            "head": 2
+        }
+    ]
+}
